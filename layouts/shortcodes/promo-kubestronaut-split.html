@@ -1,0 +1,27 @@
+{{- /* 사이버 위크 중 쿠버스트로넛을 나누어 사는 금액. 일반 번들 할인율이 쿠버스트로넛 번들 할인율보다 높을 때만 낸다.
+     번들 2개는 일반 번들 할인율(code_bundle), CKNE는 단일 자격증 할인율(code_single), 6개 묶음은 kubestronaut 할인율로 계산한다.
+     한국어 문장의 조사(이고, 으로)는 2026년 금액($668, $890.50)에 맞춰 썼으니 금액이 바뀌면 다시 본다. */ -}}
+{{- $d := hugo.Data.promo.history -}}
+{{- $c := partial "promo-cyber.html" . -}}
+{{- $ko := eq .Page.Language.Lang "ko" -}}
+{{- $nowU := now.Unix -}}
+{{- $p := false -}}
+{{- range $d.promos -}}
+  {{- if and .kubestronaut .bundle .single (le (time.AsTime (or .show_from .start)).Unix $nowU) (gt (time.AsTime .end).Unix $nowU) }}{{ $p = . }}{{ end -}}
+{{- end -}}
+{{- if and $c.active $p (gt $p.bundle $p.kubestronaut) -}}
+{{- $two := mul (float $d.kubestronaut_split_bundles_usd) (sub 1.0 (div (float $p.bundle) 100.0)) -}}
+{{- $ckne := mul (float $d.ckne_usd) (sub 1.0 (div (float $p.single) 100.0)) -}}
+{{- $split := add $two $ckne -}}
+{{- $six := mul (float $d.kubestronaut_bundle_usd) (sub 1.0 (div (float $p.kubestronaut) 100.0)) -}}
+{{- $diff := sub $six $split -}}
+{{- $f := dict -}}
+{{- range $k, $v := dict "two" $two "ckne" $ckne "split" $split "six" $six "diff" $diff -}}
+  {{- $f = merge $f (dict $k (replace (lang.FormatNumber 2 $v) ".00" "")) -}}
+{{- end -}}
+{{- if $ko -}}
+이번 사이버 위크에는 번들 2개를 {{ $p.bundle }}% 코드({{ $p.code_bundle }})로 사면 ${{ $f.two }}이고 CKNE도 지금 {{ $p.single }}% 코드({{ $p.code_single }})로 ${{ $f.ckne }}에 살 수 있어서 모두 합쳐도 ${{ $f.split }}으로 6개 묶음({{ $p.kubestronaut }}%, ${{ $f.six }})보다 ${{ $f.diff }} 적게 듭니다. 다만 쿠폰은 장바구니마다 1개만 넣을 수 있으므로 번들 2개와 CKNE는 2번에 나누어 결제하셔야 합니다.
+{{- else -}}
+During this Cyber Week, the two bundles cost ${{ $f.two }} with the {{ $p.bundle }}% code ({{ $p.code_bundle }}) and CKNE costs ${{ $f.ckne }} with the {{ $p.single }}% code ({{ $p.code_single }}), so even buying all of them now comes to ${{ $f.split }}, ${{ $f.diff }} less than the six-certification bundle at {{ $p.kubestronaut }}% (${{ $f.six }}). Coupons work one per cart, so pay for the two bundles and CKNE in separate checkouts.
+{{- end -}}
+{{- end -}}

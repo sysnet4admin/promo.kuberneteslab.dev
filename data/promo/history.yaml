@@ -15,6 +15,10 @@ cka_list_price:
 # 지난 60% 행사에서도 이 번들(CKNE가 더해지기 전)은 50%였으므로 비교 기준은 50%로 둔다. 기준이 바뀌면 kubestronaut_ref_rate를 고친다.
 kubestronaut_bundle_usd: 1995
 kubestronaut_ref_rate: 50
+# 쿠버스트로넛을 나누어 살 때의 정가. CKA+CKAD+CKS 시험 번들 1245와 KCNA+KCSA 시험 번들 425의 합, 그리고 CKNE 시험.
+# 사이버 위크처럼 일반 번들과 쿠버스트로넛 번들의 할인율이 다를 때 결제 시기 설명이 이 값으로 나누어 사는 금액을 계산한다.
+kubestronaut_split_bundles_usd: 1670
+ckne_usd: 445
 promos:
   - start: "2021-11-29"
     end: "2021-12-06T23:59:00Z"

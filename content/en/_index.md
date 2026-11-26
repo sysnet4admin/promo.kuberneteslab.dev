@@ -55,7 +55,7 @@ $1,670, $325 less than the six-certification bundle's list price. However, accor
 November 12, a title earned this way still needs CKNE when you renew on or after February 15, 2027.
 Even if you buy the CKNE exam ($445) separately then, one of the 50%-off coupons Kubestronauts receive
 every year brings it to $222.50, for a total of $1,892.50, $102.50 less than the six-certification
-bundle.
+bundle. {{< promo-kubestronaut-split >}}
 
 {{< promo-chart >}}
 
