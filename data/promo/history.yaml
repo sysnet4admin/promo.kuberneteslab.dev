@@ -10,6 +10,7 @@ cka_list_price:
   - from: "2025-02-04"
     usd: 445
 # 쿠버스트로넛 번들(KCNA, KCSA, CKA, CKAD, CKS, CKNE) 정가. 결제 시기 설명의 번들 문장이 읽는다.
+# 행사 항목의 kubestronaut와 code_kubestronaut는 이 번들의 할인율과 코드가 일반 번들과 다를 때 적는다.
 # 2026-11에 CKNE가 더해져 1645에서 1995가 됐다.
 # 지난 60% 행사에서도 이 번들(CKNE가 더해지기 전)은 50%였으므로 비교 기준은 50%로 둔다. 기준이 바뀌면 kubestronaut_ref_rate를 고친다.
 kubestronaut_bundle_usd: 1995
@@ -841,3 +842,25 @@ promos:
     note:
       ko: "컨퍼런스 참석자 혜택 코드이지만 누구나 사용 가능. 번들 50%와 쿠버스트로넛 계열 번들 5종 60%는 참석자에게 메일로 보낸 코드에만 적용"
       en: "Conference attendee benefit code, open to anyone. The 50% bundle offer and the 60% offer on the five Kubestronaut-family bundles apply only to codes emailed to attendees"
+  - start: "2026-11-27T00:00:00Z"
+    end: "2026-12-04T23:59:00Z"
+    show_from: "2026-11-26T20:00:00Z"
+    name: "Black Friday & Cyber Week 2026"
+    single: 50
+    bundle: 60
+    codes: "BFCM26CCKR / BFCM26BUNKR / BFCM26PBUNKR / BFCM26K8SKR / BFCM26ILTKR / BFCM26TOAKR / BFCM26TOMKR / BFCM26MCPAGNTKR"
+    usd_krw: 1344.65
+    fx_date: "2026-11-26"
+    source: "https://training.linuxfoundation.org/cyber-week-2026/"
+    announced: true
+    code_single: "BFCM26CCKR"
+    code_bundle: "BFCM26BUNKR"
+    kubestronaut: 50
+    code_kubestronaut: "BFCM26K8SKR"
+    link: "/go/lf-cyberweek26"
+    target:
+      ko: "사이트 전체(자격증, 번들, 강사 진행 교육, THRIVE-ONE) | THRIVE-ONE 연간 구독(해마다 갱신)과 함께 사면 자격증에만 코드 없이 65%"
+      en: "Sitewide (certifications, bundles, instructor-led training, THRIVE-ONE) | Bought with a THRIVE-ONE annual subscription (renews yearly), the certification alone gets 65% off with no code"
+    note:
+      ko: "블랙 프라이데이(11월 27~29일)와 사이버 위크(11월 30일~12월 4일)에 코드 하나로 이어서 씀. Power Bundles 60%(BFCM26PBUNKR), 쿠버스트로넛 번들 50%(BFCM26K8SKR), 강사 진행 교육 50%(BFCM26ILTKR, Guaranteed to Run 과정만), THRIVE-ONE 연간 30%(BFCM26TOAKR, 첫 1년), 월간 30%(BFCM26TOMKR, 첫 3개월), MCPA 시험과 AGNTCon + MCPCon(2027년 4월 28~29일, 샌프란시스코) 참가권 묶음 $250 할인(BFCM26MCPAGNTKR). 행사 코드로 산 사람은 2027년에 쓸 수 있는 $100 바우처를 받음"
+      en: "Black Friday (Nov 27-29) and Cyber Week (Nov 30-Dec 4) share the same codes. Power Bundles 60% (BFCM26PBUNKR), Kubestronaut bundles 50% (BFCM26K8SKR), instructor-led training 50% (BFCM26ILTKR, Guaranteed to Run courses only), THRIVE-ONE annual 30% (BFCM26TOAKR, first year), monthly 30% (BFCM26TOMKR, first 3 months), MCPA exam + AGNTCon & MCPCon pass bundle (Apr 28-29, 2027, San Francisco) $250 off (BFCM26MCPAGNTKR). Buyers using an event code get a $100 voucher for 2027"

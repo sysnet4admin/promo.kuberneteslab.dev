@@ -36,11 +36,7 @@ lastmod: 2026-10-19T00:00:00+09:00
 
 ## Is now a good time to buy?
 
-Short answer: **if your exam date is not urgent, wait for Cyber Week, which runs
-from late November to early December.** Every year for the past five years it brought
-50% off single certifications and 60-65% off bundles, and you have 12 months
-after purchase to take the exam. {{< promo-compare >}} **If you need to sit the
-exam soon, use the running promotion or the year-round code now.**
+Short answer: {{< promo-buy-lead >}} {{< promo-compare >}} {{< promo-buy-tail >}}
 
 The Kubestronaut bundle has been an exception to the
 wait-for-Cyber-Week advice. In Cyber Week 2025 and the May 2026 sale, when bundles were
@@ -49,9 +45,8 @@ and 7, 2026, it was 50% off. {{< promo-kubestronaut >}}
 
 However, on November 9, 2026 the Kubestronaut bundle grew from five certifications (KCNA, KCSA,
 CKA, CKAD, and CKS) to six by adding CKNE (Certified Kubernetes Network Engineer), and its list
-price went from $1,645 to $1,995. The prices above use the six-certification list price, but the
-50% record comes from the earlier five-certification bundle, so whether the new bundle gets the
-same rate remains to be seen at the next sale.
+price went from $1,645 to $1,995. The 50% record above comes from the earlier
+five-certification bundle, and Cyber Week 2026 also took 50% off the six-certification bundle.
 
 Separately, from February 15, 2027, new Kubestronauts also need CKNE. If you want to become a
 Kubestronaut with the current five before then, you can buy the CKA, CKAD, and CKS bundle ($1,245)

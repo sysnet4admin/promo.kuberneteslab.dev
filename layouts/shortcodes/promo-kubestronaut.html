@@ -1,4 +1,5 @@
-{{- /* 결제 시기 설명의 쿠버스트로넛 번들 문장. 진행 중인 행사의 번들 할인율을 읽어 기준(50%)과 비교한다. */ -}}
+{{- /* 결제 시기 설명의 쿠버스트로넛 번들 문장. 진행 중인 행사의 번들 할인율을 읽어 기준(50%)과 비교한다.
+     행사 항목에 kubestronaut(이 번들의 할인율)와 code_kubestronaut가 있으면 번들 할인율 대신 그 값을 쓴다. */ -}}
 {{- $d := hugo.Data.promo.history -}}
 {{- $ko := eq .Page.Language.Lang "ko" -}}
 {{- $nowU := now.Unix -}}
@@ -6,11 +7,15 @@
 {{- $ref := $d.kubestronaut_ref_rate -}}
 {{- $active := false -}}
 {{- $rate := 30 -}}
+{{- $known := 0 -}}
+{{- $kcode := "" -}}
 {{- range $d.promos -}}
   {{- if and .bundle (le (time.AsTime (or .show_from .start)).Unix $nowU) (gt (time.AsTime .end).Unix $nowU) -}}
-    {{- if gt .bundle $rate }}{{ $active = true }}{{ $rate = .bundle }}{{ end -}}
+    {{- if gt .bundle $rate }}{{ $active = true }}{{ $rate = .bundle }}{{ $known = or .kubestronaut 0 }}{{ $kcode = or .code_kubestronaut "" }}{{ end -}}
   {{- end -}}
 {{- end -}}
+{{- $bundleRate := $rate -}}
+{{- if $known }}{{ $rate = $known }}{{ end -}}
 {{- $now := mul $price (sub 1.0 (div (float $rate) 100.0)) -}}
 {{- $at := mul $price (sub 1.0 (div (float $ref) 100.0)) -}}
 {{- $diff := sub $now $at -}}
@@ -19,9 +24,9 @@
 {{- $diffS := replace (lang.FormatNumber 2 $diff) ".00" "" -}}
 {{- if ge $rate $ref -}}
 {{- if $ko -}}
-그래서 쿠버스트로넛 번들 구매를 생각하신다면 지금처럼 번들 할인율이 {{ $ref }}% 이상인 프로모션이 진행 중일 때 결제하셔도 괜찮을 것 같습니다.{{ if gt $rate $ref }} 덧붙여 이번 프로모션의 번들 할인율은 {{ $rate }}%이지만 이 번들의 할인은 {{ $ref }}%에 그칠 수 있으니 결제 화면에서 금액을 확인해 보시기 바랍니다.{{ end }}
+그래서 쿠버스트로넛 번들 구매를 생각하신다면 지금처럼 번들 할인율이 {{ $ref }}% 이상인 프로모션이 진행 중일 때 결제하셔도 괜찮을 것 같습니다.{{ if $known }}{{ if gt $bundleRate $known }} 덧붙여 이번 프로모션의 번들 할인율은 {{ $bundleRate }}%이지만 쿠버스트로넛 번들은 {{ $known }}%{{ with $kcode }}이고 코드도 {{ . }}로 따로 있습니다{{ else }}입니다{{ end }}.{{ end }}{{ else if gt $rate $ref }} 덧붙여 이번 프로모션의 번들 할인율은 {{ $rate }}%이지만 이 번들의 할인은 {{ $ref }}%에 그칠 수 있으니 결제 화면에서 금액을 확인해 보시기 바랍니다.{{ end }}
 {{- else -}}
-So if you plan to buy the Kubestronaut bundle, buying now, while bundles are {{ $ref }}% or more off, is probably fine.{{ if gt $rate $ref }} The current promotion takes {{ $rate }}% off bundles, but this bundle may stay at {{ $ref }}% off, so check the price at checkout.{{ end }}
+So if you plan to buy the Kubestronaut bundle, buying now, while bundles are {{ $ref }}% or more off, is probably fine.{{ if $known }}{{ if gt $bundleRate $known }} The current promotion takes {{ $bundleRate }}% off bundles, but the Kubestronaut bundle is {{ $known }}% off{{ with $kcode }} with its own code, {{ . }}{{ end }}.{{ end }}{{ else if gt $rate $ref }} The current promotion takes {{ $rate }}% off bundles, but this bundle may stay at {{ $ref }}% off, so check the price at checkout.{{ end }}
 {{- end -}}
 {{- else -}}
 {{- if $ko -}}

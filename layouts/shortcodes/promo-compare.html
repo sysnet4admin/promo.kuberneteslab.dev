@@ -1,3 +1,4 @@
+{{- /* 사이버 위크가 진행 중이면 그 할인으로 계산한 CKA 결제액만 내고, 아니면 지난 사이버 위크 할인율과 비교한다. */ -}}
 {{- $d := hugo.Data.promo.history -}}
 {{- $ko := eq .Page.Language.Lang "ko" -}}
 {{- $nowU := now.Unix -}}
@@ -21,7 +22,14 @@
 {{- end -}}
 {{- $usdNow := int (math.Round (mul (float $list) (sub 1.0 (div (float $rate) 100.0)))) -}}
 {{- $krwNow := mul (math.Round (div (mul $usdNow $fx) 100.0)) 100 -}}
-{{- if $cyber -}}
+{{- $cw := partial "promo-cyber.html" . -}}
+{{- if $cw.active -}}
+{{- if $ko -}}
+이 {{ $rate }}% 할인을 적용하면 CKA 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.
+{{- else -}}
+At {{ $rate }}% off, CKA costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}).
+{{- end -}}
+{{- else if $cyber -}}
 {{- $usdCy := int (math.Round (mul (float $list) (sub 1.0 (div (float $cyber) 100.0)))) -}}
 {{- $krwCy := mul (math.Round (div (mul $usdCy $fx) 100.0)) 100 -}}
 {{- $diff := sub $krwNow $krwCy -}}

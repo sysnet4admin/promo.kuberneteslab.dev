@@ -1,0 +1,26 @@
+{{- /* 사이버 위크 기록. 11월 20일 이후나 12월에 시작하고 단일 자격증 50% 이상인 행사를 사이버 위크로 본다.
+     active는 지금 진행 중인 사이버 위크가 있는지, 나머지는 그 행사를 뺀 지난 사이버 위크의 연수와 할인율 범위다. */ -}}
+{{- $d := hugo.Data.promo.history -}}
+{{- $nowU := now.Unix -}}
+{{- $active := false -}}
+{{- $cur := dict -}}
+{{- range $d.promos -}}
+  {{- $t := time.AsTime .start -}}
+  {{- $inWeek := or (eq (int $t.Month) 12) (and (eq (int $t.Month) 11) (ge $t.Day 20)) -}}
+  {{- if and $inWeek .single (ge .single 50) (le (time.AsTime (or .show_from .start)).Unix $nowU) (gt (time.AsTime .end).Unix $nowU) -}}
+    {{- $active = true -}}
+    {{- $cur = dict "single" .single "bundle" (or .bundle 0) "year" $t.Year -}}
+  {{- end -}}
+{{- end -}}
+{{- $years := slice -}}
+{{- $sMin := 100.0 }}{{ $sMax := 0.0 }}{{ $bMin := 100.0 }}{{ $bMax := 0.0 -}}
+{{- range $d.promos -}}
+  {{- $t := time.AsTime .start -}}
+  {{- $inWeek := or (eq (int $t.Month) 12) (and (eq (int $t.Month) 11) (ge $t.Day 20)) -}}
+  {{- if and $inWeek .single (ge .single 50) (lt $t.Unix $nowU) (ne $t.Year (index $cur "year")) -}}
+    {{- $years = $years | append $t.Year -}}
+    {{- $sMin = math.Min $sMin .single }}{{ $sMax = math.Max $sMax .single -}}
+    {{- with .bundle }}{{ $bMin = math.Min $bMin . }}{{ $bMax = math.Max $bMax . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "active" $active "cur" $cur "years" (len (uniq $years)) "sMin" (int $sMin) "sMax" (int $sMax) "bMin" (int $bMin) "bMax" (int $bMax) -}}

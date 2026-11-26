@@ -1,0 +1,9 @@
+{{- /* 결제 시기 설명의 마지막 문장. 사이버 위크가 진행 중이면 내지 않는다. */ -}}
+{{- $c := partial "promo-cyber.html" . -}}
+{{- if not $c.active -}}
+{{- if eq .Page.Language.Lang "ko" -}}
+<strong>시험을 곧 봐야 한다면 진행 중인 프로모션이나 상시 할인을 바로 사용하시면 됩니다.</strong>
+{{- else -}}
+<strong>If you need to sit the exam soon, use the running promotion or the year-round code now.</strong>
+{{- end -}}
+{{- end -}}

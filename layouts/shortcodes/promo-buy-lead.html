@@ -1,0 +1,22 @@
+{{- /* 결제 시기 설명의 첫 두 문장. 사이버 위크가 진행 중이면 그 기간에 맞는 문장을, 아니면 기다리라는 문장을 낸다.
+     연수와 할인율 범위는 history.yaml의 지난 사이버 위크에서 계산한다. */ -}}
+{{- $c := partial "promo-cyber.html" . -}}
+{{- $ko := eq .Page.Language.Lang "ko" -}}
+{{- $s := cond (eq $c.sMin $c.sMax) (printf "%d%%" $c.sMin) (printf (cond $ko "%d~%d%%" "%d-%d%%") $c.sMin $c.sMax) -}}
+{{- $b := cond (eq $c.bMin $c.bMax) (printf "%d%%" $c.bMin) (printf (cond $ko "%d~%d%%" "%d-%d%%") $c.bMin $c.bMax) -}}
+{{- $words := slice "zero" "one" "two" "three" "four" "five" "six" "seven" "eight" "nine" "ten" -}}
+{{- $nEn := cond (lt $c.years 11) (index $words $c.years) (string $c.years) -}}
+{{- if $c.active -}}
+{{- $cur := $c.cur -}}
+{{- if $ko -}}
+<strong>지금 사이버 위크(Cyber Week) 프로모션이 진행 중이므로 앞으로 1년 안에 시험을 보실 계획이라면 이번에 결제하시는 편이 좋을 것 같습니다.</strong> 지난 {{ $c.years }}년간 이 기간에는 단일 자격증 {{ $s }}, 번들 {{ $b }} 할인이 있었는데 이번에도 단일 자격증 {{ $cur.single }}%, 번들 {{ $cur.bundle }}% 할인이 적용됩니다. 자격증은 구매한 뒤 12개월 안에 응시하면 되기 때문에 미리 사 두시고 준비가 끝난 뒤에 시험을 보실 수 있습니다.
+{{- else -}}
+<strong>Cyber Week is running now, so if you plan to take an exam within the next year, this is a good time to buy.</strong> For the past {{ $nEn }} years this period brought {{ $s }} off single certifications and {{ $b }} off bundles, and this year it again takes {{ $cur.single }}% off single certifications and {{ $cur.bundle }}% off bundles. You have 12 months after purchase to take the exam, so you can buy now and sit the exam once you are ready.
+{{- end -}}
+{{- else -}}
+{{- if $ko -}}
+<strong>시험 일정이 급하지 않다면 11월 말에서 12월 초 사이의 사이버 위크(Cyber Week)까지 기다렸다가 결제하시는 편이 낫습니다.</strong> 최근 {{ $c.years }}년간 해마다 이 기간에 단일 자격증 {{ $s }}, 번들 {{ $b }} 할인이 있었고 자격증은 구매한 뒤 12개월 안에 응시하면 되기 때문입니다.
+{{- else -}}
+<strong>if your exam date is not urgent, wait for Cyber Week, which runs from late November to early December.</strong> Every year for the past {{ $nEn }} years it brought {{ $s }} off single certifications and {{ $b }} off bundles, and you have 12 months after purchase to take the exam.
+{{- end -}}
+{{- end -}}
