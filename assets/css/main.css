@@ -291,6 +291,42 @@ body {
     flex-wrap: wrap;
 }
 
+/* 코드가 2개면 줄 이름, 코드, 복사 버튼을 열로 맞춘다 */
+.promo-code-rows {
+    display: grid;
+    grid-template-columns: max-content max-content 1fr;
+    gap: 0.45em 0.6em;
+    align-items: center;
+}
+
+.promo-code-rows .promo-code-row {
+    display: contents;
+}
+
+.promo-code-rows .promo-copy-btn {
+    justify-self: start;
+}
+
+.promo-code-label {
+    font-size: 0.9em;
+    color: var(--secondary);
+}
+
+.promo-code-label strong {
+    color: var(--primary);
+}
+
+@media (max-width: 480px) {
+    .promo-code-rows {
+        grid-template-columns: max-content 1fr;
+    }
+
+    .promo-code-rows .promo-code-label {
+        grid-column: 1 / -1;
+        margin-top: 0.2em;
+    }
+}
+
 .promo-code {
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     background: var(--code-bg);
