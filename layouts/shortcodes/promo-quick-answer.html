@@ -1,0 +1,5 @@
+{{- /* 행사 기간에만 배너 아래에 짧은 질문과 답을 낸다. 값은 history.yaml 행사 항목의 seo.q, seo.a다. */ -}}
+{{- $seo := partial "promo-seo.html" .Page -}}
+{{- with $seo.q -}}
+<p class="promo-qa"><strong>Q. {{ . }}</strong><br>A. {{ $seo.a }}</p>
+{{- end -}}

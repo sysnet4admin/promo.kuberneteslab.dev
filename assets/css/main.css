@@ -391,6 +391,16 @@ body {
     color: var(--promo-accent-hover);
 }
 
+.promo-qa {
+    margin: 0.9em 0 0;
+    padding: 0.7em 1em;
+    border-left: 3px solid var(--promo-accent);
+    background: var(--code-bg);
+    border-radius: 4px;
+    font-size: 0.95em;
+    line-height: 1.7;
+}
+
 .promo-banner-note {
     font-size: 0.82em;
     color: var(--secondary);

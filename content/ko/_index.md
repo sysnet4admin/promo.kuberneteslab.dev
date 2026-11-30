@@ -30,6 +30,8 @@ lastmod: 2026-10-19T00:00:00+09:00
 
 {{< promo-current >}}
 
+{{< promo-quick-answer >}}
+
 </div>
 
 <p class="promo-byline">조훈 (CNCF Ambassador, AAIF(Agentic AI Foundation) Ambassador, Kubestronaut) · <a href="https://kuberneteslab.dev/ko/about/">소개</a></p>

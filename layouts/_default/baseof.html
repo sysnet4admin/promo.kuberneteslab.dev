@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ block "title" . }}{{ .Title | default site.Title }}{{ end }}</title>
-  {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+  <title>{{ block "title" . }}{{ (partial "promo-seo.html" .).title | default (.Title | default site.Title) }}{{ end }}</title>
+  {{ with (partial "promo-seo.html" .).description | default .Description }}<meta name="description" content="{{ . }}">{{ end }}
   {{ with .Params.robots }}<meta name="robots" content="{{ . }}">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   {{ range site.Home.AllTranslations }}

@@ -13,6 +13,17 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {{- $seo := partial "promo-seo.html" .Page }}
+    {{- with $seo.q }}
+    {
+      "@type": "Question",
+      "name": {{ . | jsonify }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ $seo.a | plainify | jsonify }}
+      }
+    }{{ if $items }},{{ end }}
+    {{- end }}
     {{- range $i, $e := $items }}{{ if $i }},{{ end }}
     {
       "@type": "Question",

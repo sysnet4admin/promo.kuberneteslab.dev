@@ -1,0 +1,15 @@
+{{- /* 첫 화면에서 진행 중인 행사 항목에 seo(title, description, q, a)가 있으면 그 언어 값을 돌려준다.
+     검색이 몰리는 행사(사이버 위크 등)에만 적고, 행사가 끝나면 페이지의 원래 제목과 설명으로 돌아간다. */ -}}
+{{- $out := dict -}}
+{{- if .IsHome -}}
+  {{- $lang := .Language.Lang -}}
+  {{- $nowU := now.Unix -}}
+  {{- range hugo.Data.promo.history.promos -}}
+    {{- if and .seo (le (time.AsTime (or .show_from .start)).Unix $nowU) (gt (time.AsTime .end).Unix $nowU) -}}
+      {{- $s := .seo -}}
+      {{- $out = dict -}}
+      {{- range $k, $v := $s }}{{ with index $v $lang }}{{ $out = merge $out (dict $k .) }}{{ end }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}
