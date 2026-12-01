@@ -744,6 +744,23 @@ body {
     margin-top: 0.6em;
 }
 
+.promo-faq-link {
+    margin: -0.2em 0 1em;
+    padding: 0.25em 0.75em;
+    font-size: 0.82em;
+    color: var(--secondary);
+    background: none;
+    border: 1px solid var(--tertiary);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.promo-faq-link:hover,
+.promo-faq-link.is-copied {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
 .promo-faq summary {
     cursor: pointer;
     padding: 0.7em 0;

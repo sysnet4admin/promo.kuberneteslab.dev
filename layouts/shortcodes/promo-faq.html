@@ -2,15 +2,21 @@
 {{- $items := index hugo.Data.faq site.Language.Lang -}}
 {{- /* group이 바뀌는 자리에 소제목을 넣는다. 같은 group의 항목은 data/faq.yaml에서 이어 둔다. */ -}}
 {{- $prev := "" -}}
+{{- $ko := eq site.Language.Lang "ko" -}}
 <div class="promo-faq">
 {{- range $items }}
 {{- if and .group (ne .group $prev) }}
 <h3 class="promo-faq-group">{{ .group }}</h3>
 {{- $prev = .group }}
 {{- end }}
+{{- /* id는 공유 링크 주소(#id)라 바꾸지 않는다. ko와 en은 같은 id를 쓴다. */ -}}
+{{- if not .id }}{{ warnf "data/faq.yaml: id가 없는 질문이 있습니다: %s" .q }}{{ end }}
 <details{{ with .id }} id="{{ . }}"{{ end }}>
 <summary>{{ .q }}</summary>
 <p>{{ .a | safeHTML }}</p>
+{{- with .id }}
+<button type="button" class="promo-faq-link" data-faq-link="{{ . }}" data-copied-label="{{ cond $ko "링크를 복사했습니다" "Link copied" }}">{{ cond $ko "이 질문 링크 복사" "Copy link to this question" }}</button>
+{{- end }}
 </details>
 {{- end }}
 </div>
