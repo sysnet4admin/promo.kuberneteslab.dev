@@ -2,6 +2,7 @@
 # 답변에 링크를 넣을 수 있고, JSON-LD에는 태그를 벗겨서 넣는다.
 ko:
   - q: "쿠버스트로넛 번들 같은 번들 상품에도 30% 할인 코드가 적용되나요?"
+    group: 할인 코드와 결제
     a: >-
       네, 적용됩니다. 자격증 여러 개를 묶은 번들 상품은 원래 같은 자격증을 하나씩 정가로 살 때보다 7~15% 정도
       저렴하게 나와 있는데 이 번들 가격에서 상시 할인 코드로 30%를 한 번 더 할인받을 수 있습니다. 예를 들어
@@ -12,6 +13,7 @@ ko:
       프로모션 기간에는 코드와 할인율, 적용 대상이 행사마다 다르기 때문에 그때는 위쪽 배너의 코드를 먼저 확인해
       보시는 게 좋을 것 같습니다(<a href="/go/lf-kubestronaut" target="_blank" rel="noopener sponsored">쿠버스트로넛 번들</a>, <a href="/go/lf-golden-kubestronaut" target="_blank" rel="noopener sponsored">골든 쿠버스트로넛 번들</a>).
   - q: "CNCF 외 재단 자격증인 MCPA에도 할인 코드가 적용되나요?"
+    group: 할인 코드와 결제
     a: >-
       네, 적용됩니다. MCPA(Model Context Protocol Associate)는 에이전틱 AI 재단(AAIF, Agentic AI
       Foundation)의 자격증인데 리눅스 재단이 쿠버네티스 자격증과 같은 교육 사이트에서 판매하고 있어서
@@ -19,7 +21,17 @@ ko:
       적용해 $175가 되고 시험과 THRIVE-ONE 연간 구독을 묶은 번들 상품은 정가가 $495입니다. 시험은 온라인으로 감독을 받으며 90분 동안 객관식 문제를 푸는 방식이고
       재응시 기회 1회가 포함되어 있습니다. 재응시를 하더라도 응시 기간은 결제한 날부터 12개월이고 취득한 자격은 2년
       동안 유효합니다(<a href="/go/lf-mcpa" target="_blank" rel="noopener sponsored">MCPA 안내 페이지</a>).
+  - q: "결제한 뒤 취소하거나 환불받을 수 있나요?"
+    group: 할인 코드와 결제
+    a: >-
+      자격증 시험은 결제 후 영업일 기준 3일이 지나지 않았고 시험 예약도 하지 않은 상태일 때만 환불을
+      요청할 수 있습니다. 이러닝(e-Learning, 혼자 진도를 나가는 온라인 강의)은 결제 후 3일이 지나지 않았고
+      강의를 다 듣지 않았다면 환불됩니다. 강사 진행 교육(Instructor-Led Training, 강사가 정해진 일정에
+      실시간으로 진행하는 수업)은 주말을 포함해 수업 14일 전까지 요청해야 하고 처리 수수료 3%를 뺀 금액을
+      돌려받습니다. 요청은 리눅스 재단 계정으로 <a href="https://trainingsupport.linuxfoundation.org" target="_blank" rel="noopener">지원 포털</a>에 로그인해서 하시면 됩니다.
+      나중에 더 큰 할인이 나오더라도 차액을 돌려준다는 내용은 공식 정책에 없습니다(<a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-refund-policy" target="_blank" rel="noopener">시험 환불 정책</a>, <a href="https://training.linuxfoundation.org/about/faqs/payments-faq/" target="_blank" rel="noopener">결제 FAQ</a>).
   - q: "결제하고 나서 언제까지 시험을 봐야 하나요?"
+    group: 시험과 자격증
     id: exam-deadline
     a: >-
       결제한 날부터 12개월 안에 시험을 예약하고 치르시면 되고 응시 기회는 재응시 1회를 포함해 2회 주어집니다.
@@ -35,44 +47,12 @@ ko:
       <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam" target="_blank" rel="noopener">응시자 핸드북의 시험 예약 안내</a>와
       <a href="https://training.linuxfoundation.org/about/faqs/certification-faq/" target="_blank" rel="noopener">자격증 FAQ</a>에 기록되어 있으니 참고하시기 바랍니다.
   - q: "자격증은 몇 년 동안 유효한가요?"
+    group: 시험과 자격증
     a: >-
       CKA, CKAD, CKS 그리고 CKNE는 합격한 날부터 2년 동안 유효합니다. 다만 2024년 4월 1일 전에 딴 CKA와 CKAD는
       유효 기간이 3년입니다. 참고로 CKS는 CKA에 먼저 합격해야 응시할 수 있지만 2026년 11월에 나온 CKNE는 따로 필요한 자격증이 없습니다(<a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks" target="_blank" rel="noopener">시험 FAQ</a>, <a href="https://docs.linuxfoundation.org/tc-docs/certification/frequently-asked-questions-ckne" target="_blank" rel="noopener">CKNE 시험 FAQ</a>, <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/" target="_blank" rel="noopener">CKNE 시험 안내</a>).
-  - q: "CARE 프로그램은 무엇인가요?"
-    id: care
-    a: >-
-      CARE(Certification Advancement &amp; Recertification Experience)는 리눅스 재단이 2026년 1월 1일부터 운영하는 프로그램으로,
-      상위 자격증을 새로 따거나 갱신하면 예전에 딴 하위 자격증도 자동으로 유효한 상태가 되고 만료일도 함께 맞춰집니다. 리눅스 재단이
-      안내한 연결을 보면 CKA나 CKAD에는 KCNA가, CKNE에는 CKA와 KCNA가, LFCS에는 LFCA가 하위 자격증으로 연결되어 있습니다. 그리고
-      CKS에는 KCSA와 CKA가 연결되어 있어서 CKS를 따거나 갱신하면 CKA에 연결된 KCNA까지 함께 유효해집니다. 다만 연결마다 시작일이
-      다른데 CKA나 CKAD에서 KCNA로, CKS에서 KCSA로 이어지는 연결은 2026년 1월 1일, CKS에서 CKA로는 6월 18일, LFCS에서 LFCA로는
-      8월 1일, CKNE에서 CKA와 KCNA로는 11월 1일에 시작되었습니다. 그래서 그 날짜 이후에 상위 자격증을 따거나 갱신한 경우에만
-      적용됩니다. 이미 만료된 하위 자격증도 한 번이라도 딴 적이 있다면 다시 인정되지만 한 번도 딴 적이 없는 자격증을 새로 받을 수는
-      없습니다. 또 자격증을 서로 다른 리눅스 재단 계정으로 땄다면 자동으로 처리되지 않으니 리눅스 재단 지원팀에 사용한 계정을 모두
-      알려 주고 계정 연동을 요청하셔야 합니다. 하위 자격증의 만료일이 바뀌기까지는 영업일 기준으로 며칠이 걸리고 바뀐 만료일은
-      리눅스 재단 교육 포털과 Credly 배지에도 표시됩니다(<a href="https://training.linuxfoundation.org/care-program/" target="_blank" rel="noopener">CARE 프로그램</a>).
-  - q: "CKS와 CKAD만 갱신해도 쿠버스트로넛(Kubestronaut)을 유지할 수 있나요?"
-    a: >-
-      2027년 2월 15일 전에 갱신하신다면 가능합니다. 바로 앞 질문의 CARE 프로그램에 따라 CKS를 갱신하면 KCSA, CKA 그리고 KCNA가
-      함께 유효해지고 CKAD는 직접 갱신하게 되므로 쿠버스트로넛 자격증 5개를 시험 2개로 유지할 수 있습니다. 다만 KCSA, CKA 그리고
-      KCNA는 예전에 딴 적이 있어야 하고 CKA는 2026년 6월 18일 이후에 CKS를 따거나 갱신한 경우에만 대상이 됩니다. 쿠버스트로넛
-      타이틀은 5개 자격증 중 하나가 처음 만료되면 그해 연말까지만 유지되니 CKS와 CKAD의 만료일에 맞춰 갱신하시는 게 좋을 것
-      같습니다. 하지만 2027년 2월 15일부터 새로 쿠버스트로넛이 되는 분은 CKNE도 따야 합니다. 리눅스 재단 교육팀이 11월 12일에
-      제휴 파트너에게 보낸 안내에 따르면 지금 쿠버스트로넛인 분도 2027년 2월 15일 이후에 갱신할 때는 CKNE가 있어야 한다고 합니다.
-      쿠버스트로넛 FAQ에는 그날부터 CKNE가 조건에 더해진다는 내용만 있고 기존 보유자의 갱신 조건은 아직 적혀 있지 않습니다. CARE에는
-      CKNE와 연결된 상위 자격증이 없어서 그때부터는 CKS, CKAD 그리고 CKNE 3개를 갱신하셔야 합니다(<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">쿠버스트로넛 FAQ</a>,
-      <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank" rel="noopener">쿠버스트로넛 프로그램</a>).
-  - q: "골든 쿠버스트로넛도 갱신해야 하나요?"
-    a: >-
-      골든 쿠버스트로넛 타이틀은 한 번 받으면 따로 갱신하지 않아도 계속 유지되고 새 CNCF 자격증이 나와도 그 자격증을 따지 않아도 됩니다. CKNE도 2027년 2월 15일부터 골든
-      타이틀을 새로 받을 때는 필요하지만 이미 골든 타이틀을 받은 분에게는 해당하지 않습니다. 쿠버스트로넛 타이틀이 만료되더라도 골든 타이틀과 골든
-      혜택은 대부분 그대로 남습니다. 다만 골든 혜택 중 THRIVE-ONE 구독은 쿠버스트로넛 타이틀이 유효할 때만 사용할 수 있고 해마다 받는 50% 할인 쿠폰 같은 쿠버스트로넛 혜택도 없어집니다.
-      그래서 이런 혜택을 계속 받으시려면 앞의 질문처럼 쿠버스트로넛 타이틀을 제때 갱신하시는 편이 좋겠습니다. 이때 앞의 질문에 적은 리눅스 재단 교육팀 안내에 따르면
-      2027년 2월 15일 이후의 갱신에는 CKNE도 필요하다고 합니다(<a
-      href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">쿠버스트로넛
-      FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
-      rel="noopener">쿠버스트로넛 프로그램</a>).
   - q: "앞으로 새로 나올 쿠버네티스 자격증이 있나요?"
+    group: 시험과 자격증
     a: >-
       네, 있습니다. CNCF는 2026년 11월 10일에 CKNE(Certified Kubernetes Network Engineer)를 정식으로 출시하면서 2027년에
       KAIA(Kubernetes AI Associate)와 CKIE(Certified Kubernetes Inference Engineer) 2개의 AI 자격증을 더 내놓을 계획이라고
@@ -87,16 +67,85 @@ ko:
       href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">쿠버스트로넛
       FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
       rel="noopener">쿠버스트로넛 프로그램</a>).
-  - q: "결제한 뒤 취소하거나 환불받을 수 있나요?"
+  - q: "CARE 프로그램은 무엇인가요?"
+    group: 자격증 갱신과 쿠버스트로넛
+    id: care
     a: >-
-      자격증 시험은 결제 후 영업일 기준 3일이 지나지 않았고 시험 예약도 하지 않은 상태일 때만 환불을
-      요청할 수 있습니다. 이러닝(e-Learning, 혼자 진도를 나가는 온라인 강의)은 결제 후 3일이 지나지 않았고
-      강의를 다 듣지 않았다면 환불됩니다. 강사 진행 교육(Instructor-Led Training, 강사가 정해진 일정에
-      실시간으로 진행하는 수업)은 주말을 포함해 수업 14일 전까지 요청해야 하고 처리 수수료 3%를 뺀 금액을
-      돌려받습니다. 요청은 리눅스 재단 계정으로 <a href="https://trainingsupport.linuxfoundation.org" target="_blank" rel="noopener">지원 포털</a>에 로그인해서 하시면 됩니다.
-      나중에 더 큰 할인이 나오더라도 차액을 돌려준다는 내용은 공식 정책에 없습니다(<a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-refund-policy" target="_blank" rel="noopener">시험 환불 정책</a>, <a href="https://training.linuxfoundation.org/about/faqs/payments-faq/" target="_blank" rel="noopener">결제 FAQ</a>).
+      CARE(Certification Advancement &amp; Recertification Experience)는 리눅스 재단이 2026년 1월 1일부터 운영하는 프로그램으로,
+      상위 자격증을 새로 따거나 갱신하면 예전에 딴 하위 자격증도 자동으로 유효한 상태가 되고 만료일도 함께 맞춰집니다. 리눅스 재단이
+      안내한 연결을 보면 CKA나 CKAD에는 KCNA가, CKNE에는 CKA와 KCNA가, LFCS에는 LFCA가 하위 자격증으로 연결되어 있습니다. 그리고
+      CKS에는 KCSA와 CKA가 연결되어 있어서 CKS를 따거나 갱신하면 CKA에 연결된 KCNA까지 함께 유효해집니다. 다만 연결마다 시작일이
+      다른데 CKA나 CKAD에서 KCNA로, CKS에서 KCSA로 이어지는 연결은 2026년 1월 1일, CKS에서 CKA로는 6월 18일, LFCS에서 LFCA로는
+      8월 1일, CKNE에서 CKA와 KCNA로는 11월 1일에 시작되었습니다. 그래서 그 날짜 이후에 상위 자격증을 따거나 갱신한 경우에만
+      적용됩니다. 이미 만료된 하위 자격증도 한 번이라도 딴 적이 있다면 다시 인정되지만 한 번도 딴 적이 없는 자격증을 새로 받을 수는
+      없습니다. 또 자격증을 서로 다른 리눅스 재단 계정으로 땄다면 자동으로 처리되지 않으니 리눅스 재단 지원팀에 사용한 계정을 모두
+      알려 주고 계정 연동을 요청하셔야 합니다. 하위 자격증의 만료일이 바뀌기까지는 영업일 기준으로 며칠이 걸리고 바뀐 만료일은
+      리눅스 재단 교육 포털과 Credly 배지에도 표시됩니다(<a href="https://training.linuxfoundation.org/care-program/" target="_blank" rel="noopener">CARE 프로그램</a>).
+  - q: "CKS와 CKAD만 갱신해도 쿠버스트로넛(Kubestronaut)을 유지할 수 있나요?"
+    group: 자격증 갱신과 쿠버스트로넛
+    id: kubestronaut-renew
+    a: >-
+      2027년 2월 15일 전에 갱신하신다면 가능합니다. <a href="#care">CARE 프로그램</a>에 따라 CKS를 갱신하면 KCSA, CKA 그리고 KCNA가
+      함께 유효해지고 CKAD는 직접 갱신하게 되므로 쿠버스트로넛 자격증 5개를 시험 2개로 유지할 수 있습니다. 다만 KCSA, CKA 그리고
+      KCNA는 예전에 딴 적이 있어야 하고 CKA는 2026년 6월 18일 이후에 CKS를 따거나 갱신한 경우에만 대상이 됩니다. 쿠버스트로넛
+      타이틀은 5개 자격증 중 하나가 처음 만료되면 그해 연말까지만 유지되니 CKS와 CKAD의 만료일에 맞춰 갱신하시는 게 좋을 것
+      같습니다. 하지만 2027년 2월 15일부터 새로 쿠버스트로넛이 되는 분은 CKNE도 따야 합니다. 리눅스 재단 교육팀이 11월 12일에
+      제휴 파트너에게 보낸 안내에 따르면 지금 쿠버스트로넛인 분도 2027년 2월 15일 이후에 갱신할 때는 CKNE가 있어야 한다고 합니다.
+      쿠버스트로넛 FAQ에는 그날부터 CKNE가 조건에 더해진다는 내용만 있고 기존 보유자의 갱신 조건은 아직 적혀 있지 않습니다. CARE에는
+      CKNE와 연결된 상위 자격증이 없어서 그때부터는 CKS, CKAD 그리고 CKNE 3개를 갱신하셔야 합니다(<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">쿠버스트로넛 FAQ</a>,
+      <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank" rel="noopener">쿠버스트로넛 프로그램</a>).
+  - q: "골든 쿠버스트로넛도 갱신해야 하나요?"
+    group: 자격증 갱신과 쿠버스트로넛
+    a: >-
+      골든 쿠버스트로넛 타이틀은 한 번 받으면 따로 갱신하지 않아도 계속 유지되고 새 CNCF 자격증이 나와도 그 자격증을 따지 않아도 됩니다. CKNE도 2027년 2월 15일부터 골든
+      타이틀을 새로 받을 때는 필요하지만 이미 골든 타이틀을 받은 분에게는 해당하지 않습니다. 쿠버스트로넛 타이틀이 만료되더라도 골든 타이틀과 골든
+      혜택은 대부분 그대로 남습니다. 다만 골든 혜택 중 THRIVE-ONE 구독은 쿠버스트로넛 타이틀이 유효할 때만 사용할 수 있고 해마다 받는 50% 할인 쿠폰 같은 쿠버스트로넛 혜택도 없어집니다.
+      그래서 이런 혜택을 계속 받으시려면 <a href="#kubestronaut-renew">쿠버스트로넛 유지 질문</a>의 답변처럼 쿠버스트로넛 타이틀을 제때 갱신하시는 편이 좋겠습니다. 이때 그 답변에 적은 리눅스 재단 교육팀 안내에 따르면
+      2027년 2월 15일 이후의 갱신에는 CKNE도 필요하다고 합니다(<a
+      href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">쿠버스트로넛
+      FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
+      rel="noopener">쿠버스트로넛 프로그램</a>).
+  - q: "리눅스 재단 계정 여러 개를 병합할 수 있나요?"
+    group: 리눅스 재단 계정
+    id: account-merge
+    a: >-
+      네, 병합할 수는 있지만 병합해도 교육 과정과 자격증 시험 기록이 다른 계정으로 옮겨지지 않기 때문에 교육과 자격증 쪽에서는 사실상
+      병합하는 효과가 없습니다. 이미 딴 자격증은 계정을 병합하지 않고도 쿠버스트로넛과 CARE 프로그램에서 함께 인정받을 수 있고 그 방법은
+      <a href="#account-certs">여러 계정에서 딴 자격증 질문</a>의 답변에 정리했습니다. 병합은 개인 계정과 업무용 계정처럼 계정이 여러 개일
+      때 리눅스 재단 지원팀에 요청해서 진행하는데, 이때 교육 과정 기록과 자격증 시험 기록은 다른 계정으로 옮겨지지 않습니다(<a href="https://app.lfx.dev/docs/account/identities#merge-two-lfx-accounts" target="_blank" rel="noopener">LFX 계정 안내</a>).
+      또 진행 중인(active) 교육 과정 구매나 시험이 있는 계정은 아예 병합할 수 없고(<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925407#:~:text=we%20cannot%20merge%20usernames%20with%20active%20training%20purchases%20or%20exams" target="_blank" rel="noopener">리눅스 재단 계정 도움말</a>) 구매한 교육 과정과
+      시험도 사용자 이름(username)에 연결되어 있어서 새로 만든 계정으로 이전되지 않습니다(<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925186#:~:text=Training%20and%20Certification%20purchases%20will%20NOT%20transfer" target="_blank" rel="noopener">리눅스 재단 SSO FAQ</a>). 다른 계정으로
+      넘기는 절차도 공식 문서에서 찾을 수 없었기 때문에 이미 구매한 시험과 교육 과정은 구매한 계정에서 그대로 사용하시게 될 것으로
+      보입니다. 아직 어느 계정에도 등록하지 않은 바우처(voucher, 시험을 신청할 때 넣는 구매 코드)를 어느 계정에 등록해야 하는지에 대한
+      공식 안내도 확인하지 못했습니다. 회사가 직원용으로 산 바우처는 받을 사람을 회사가 정한다고 리눅스 재단 약관에 적혀 있고(<a href="https://training.linuxfoundation.org/about/policies/#:~:text=control%20who%20receives%20those%20vouchers" target="_blank" rel="noopener">교육 약관</a>)
+      회사와 리눅스 재단이 맺은 계약에 따라 조건이 붙을 수도 있으니 등록하기 전에 바우처를 준 곳에 먼저 확인해 보시기 바랍니다.
+  - q: "여러 리눅스 재단 계정에서 딴 자격증도 함께 인정받을 수 있나요?"
+    group: 리눅스 재단 계정
+    id: account-certs
+    a: >-
+      네, 계정을 병합하지 않고 그대로 둔 채 각 계정의 정보를 모아 확인을 요청하면 쿠버스트로넛과 CARE 프로그램에서 여러 계정의 자격증을
+      함께 인정받는 방법이 있습니다. 다만 프로그램마다 문의처가 다릅니다. 쿠버스트로넛의 경우에는 사용한 LFID(Linux Foundation ID,
+      리눅스 재단 사용자 이름)나 메일 주소를 모두 적어 kubestronaut@cncf.io로 보내면 CNCF가 여러 계정의 자격증을 함께 고려해 쿠버스트로넛
+      여부를 수동으로 확인해 줄 수 있다고 합니다(<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/#i-have-passed-certifications-in-2-different-linux-foundation-accounts" target="_blank" rel="noopener">쿠버스트로넛 FAQ</a>). <a href="#care">CARE 프로그램</a>은 자격증을 딴 계정이 서로
+      다르면 자동으로 적용되지 않지만 리눅스 재단 지원팀에 사용한 계정을 모두 알리면 계정을 연동해 수동으로 처리해 줍니다(<a href="https://training.linuxfoundation.org/care-program/#:~:text=I%20passed%20CARE%2Deligible%20exams%20using%20different%20Linux%20Foundation%20accounts" target="_blank" rel="noopener">CARE 프로그램 FAQ</a>).
+      그리고 디지털 배지 서비스인 Credly의 배지가 서로 다른 메일로 발급되었다면 Credly 계정 하나에 그 메일을 모두 등록해 두시면 한
+      프로필에서 함께 보실 수 있습니다. 이때 배지가 발급된 메일을 지우면 배지와 프로필의 연결에 영향을 줄 수 있다고 하니 등록한 메일은
+      지우지 않고 그대로 유지하시는 편이 좋겠습니다(<a href="https://support.credly.com/hc/en-us/articles/360021220951-Can-I-add-multiple-emails-to-my-account" target="_blank" rel="noopener">Credly 안내</a>).
+  - q: "리눅스 재단 계정의 기본 메일을 바꿀 수 있나요?"
+    group: 리눅스 재단 계정
+    id: account-email
+    a: >-
+      네, 바꿀 수 있습니다. 계정에 다른 메일을 추가해 인증한 뒤 Make Primary를 선택하면 그 메일이 기본 메일(primary email)이 되므로
+      계정을 따로 병합할 필요는 없습니다(<a href="https://app.lfx.dev/docs/account/settings#email-settings" target="_blank" rel="noopener">LFX 계정 설정 안내</a>).
+      다만 메일 1개는 계정 1개에만 연동할 수 있어서 다른 계정에 이미 연동된 메일은 추가되지 않고 리눅스 재단 지원팀에 문의하라는
+      안내가 나옵니다(<a href="https://app.lfx.dev/docs/account/identities#:~:text=A%20single%20identity%20can%20only%20be%20linked%20to%20one%20LFX%20account" target="_blank" rel="noopener">LFX 계정 안내</a>).
+      그리고 <a href="#account-merge">계정 병합 질문</a>의 답변에서 말씀드린 것처럼 구매한 교육 과정과 시험은 사용자 이름에 연결되어 있으므로 메일을 바꿔도 그 계정에 그대로
+      유지될 것으로 추정됩니다. 그런데 기본 메일에 접근할 수 없어서 로그인도 비밀번호 재설정도 할 수 없게 되면 지원팀에 계정 정보와
+      구매 영수증을 보내 계정 소유를 확인받아야 합니다(<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925186#:~:text=proof%20of%20account%20ownership" target="_blank" rel="noopener">리눅스 재단 SSO FAQ</a>).
+      그래서 그 메일을 곧 사용할 수 없게 될 예정이라면 미리 바꿔 두시기 바랍니다.
 en:
   - q: "Does the 30% code work on bundles such as the Kubestronaut bundle?"
+    group: Discount codes and payment
     a: >-
       Yes. Certification bundles are already priced 7-15% below buying the same certifications one by one at
       list price, and the code takes another 30% off the bundle price. For example, KCNA, KCSA, CKA, CKAD, CKS,
@@ -106,6 +155,7 @@ en:
       include the bundle's own discount, and the code itself is still 30% off. Promotions differ in code,
       discount, and what they cover, so check the banner above during a promotion (<a href="/go/lf-kubestronaut" target="_blank" rel="noopener sponsored">Kubestronaut bundle</a>, <a href="/go/lf-golden-kubestronaut" target="_blank" rel="noopener sponsored">Golden Kubestronaut bundle</a>).
   - q: "Does the discount code work on MCPA, a certification from a foundation other than CNCF?"
+    group: Discount codes and payment
     a: >-
       Yes. MCPA (Model Context Protocol Associate) is an Agentic AI Foundation (AAIF) certification.
       The Linux Foundation sells it in the same training catalog as its Kubernetes certifications, so the
@@ -113,7 +163,17 @@ en:
       bundle with a THRIVE-ONE annual subscription lists at $495. The exam is online
       proctored multiple choice, 90 minutes long, with one retake included. You have 12 months from purchase
       to take it, including the retake, and the certification is valid for 2 years (<a href="/go/lf-mcpa" target="_blank" rel="noopener sponsored">MCPA page</a>).
+  - q: "Can I cancel or get a refund after buying?"
+    group: Discount codes and payment
+    a: >-
+      An exam can be refunded only within three business days of purchase and before you schedule or take
+      it. Self-paced e-learning courses can be refunded within three days if you have not completed them,
+      and instructor-led training (live classes on a set schedule) needs a request at least 14 days before
+      the class, with a 3% processing fee deducted. Requests go through the <a href="https://trainingsupport.linuxfoundation.org" target="_blank" rel="noopener">training support portal</a> with your LF account.
+      The official policies do not mention refunding the difference if a bigger discount appears after you
+      buy (<a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-refund-policy" target="_blank" rel="noopener">exam refund policy</a>, <a href="https://training.linuxfoundation.org/about/faqs/payments-faq/" target="_blank" rel="noopener">payments FAQ</a>).
   - q: "How long do I have to take the exam after buying?"
+    group: Exams and certifications
     id: exam-deadline
     a: >-
       You have 12 months from purchase to schedule and take the exam, with two attempts including one retake.
@@ -130,50 +190,13 @@ en:
       <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam" target="_blank" rel="noopener">scheduling section of the Candidate Handbook</a>
       and the <a href="https://training.linuxfoundation.org/about/faqs/certification-faq/" target="_blank" rel="noopener">Certification FAQ</a>.
   - q: "How long is the certification valid?"
+    group: Exams and certifications
     a: >-
       CKA, CKAD, CKS, and CKNE are valid for 2 years. CKA and CKAD earned before April 1, 2024 are valid
       for 3 years. You must pass CKA before you can take CKS, while CKNE, released in November 2026, has no
       prerequisite (<a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks" target="_blank" rel="noopener">exam FAQ</a>, <a href="https://docs.linuxfoundation.org/tc-docs/certification/frequently-asked-questions-ckne" target="_blank" rel="noopener">CKNE exam FAQ</a>, <a href="https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/" target="_blank" rel="noopener">CKNE exam page</a>).
-  - q: "What is the CARE program?"
-    id: care
-    a: >-
-      CARE (Certification Advancement &amp; Recertification Experience) is a Linux Foundation program that started on
-      January 1, 2026. When you earn or recertify a higher-level certification, the lower-level certifications you earned
-      before become current again, and their expiration dates are aligned. In the paths the Linux Foundation lists, CKA or
-      CKAD links to KCNA, CKNE links to CKA and KCNA, and LFCS links to LFCA. CKS links to KCSA and CKA, so earning or
-      recertifying CKS also brings back KCNA through CKA. Each link started on a different date: CKA or CKAD to KCNA and CKS
-      to KCSA on January 1, 2026, CKS to CKA on June 18, LFCS to LFCA on August 1, and CKNE to CKA and KCNA on November 1.
-      CARE applies only when the higher-level certification is earned or recertified on or after that date. An expired
-      lower-level certification comes back as long as you earned it before, but you cannot get a certification you have
-      never held. If you earned the certifications under different Linux Foundation accounts, this is not automatic: send
-      Linux Foundation Support all the accounts you used and ask them to link the accounts. The new expiration dates take a
-      few business days to appear, and then show in the Linux Foundation training portal and on your Credly badges
-      (<a href="https://training.linuxfoundation.org/care-program/" target="_blank" rel="noopener">CARE program</a>).
-  - q: "Can I keep Kubestronaut by renewing only CKS and CKAD?"
-    a: >-
-      Yes, if you renew before February 15, 2027. Under the CARE program described above, renewing CKS brings KCSA, CKA,
-      and KCNA back to current, and you renew CKAD directly, so two exams keep all five Kubestronaut certifications
-      current. You must have earned KCSA, CKA, and KCNA before, and CKA is covered only when CKS is earned or recertified
-      on or after June 18, 2026. The Kubestronaut title lasts only until the end of the year in which the first of your
-      five certifications expires, so it is a good idea to plan your renewals around the CKS and CKAD expiration dates.
-      From February 15, 2027, however, new Kubestronauts also need CKNE. According to a notice the Linux Foundation
-      Education team sent to affiliate partners on November 12, current Kubestronauts also need to pass CKNE when they renew
-      on or after February 15, 2027; the Kubestronaut FAQ only says that CKNE joins the requirements from that date and does
-      not yet cover renewals by current holders. No higher-level certification links to CKNE in CARE, so from then on you
-      renew three exams: CKS, CKAD, and CKNE (<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">Kubestronaut FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank" rel="noopener">Kubestronaut program</a>).
-  - q: "Do I need to renew Golden Kubestronaut?"
-    a: >-
-      No. Once you earn Golden Kubestronaut, you keep the title without renewing, and you do not need to pass new
-      CNCF certifications when they are released. From February 15, 2027, CKNE is also required to earn Golden, but
-      this does not apply to people who already hold the Golden title. Even if your Kubestronaut title expires, the Golden title and most
-      Golden benefits stay. The exception is the THRIVE-ONE subscription, which requires a current Kubestronaut
-      title, and you also lose Kubestronaut benefits such as the yearly 50%-off certification coupons. To keep
-      those, renew your Kubestronaut title on time as described above. According to the Linux Foundation notice
-      mentioned above, renewals on or after February 15, 2027 also need CKNE (<a
-      href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">Kubestronaut
-      FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
-      rel="noopener">Kubestronaut program</a>).
   - q: "Are more Kubernetes certifications on the way?"
+    group: Exams and certifications
     a: >-
       Yes. When CNCF released CKNE (Certified Kubernetes Network Engineer) on November 10, 2026, it also announced
       plans for two AI certifications in 2027: KAIA (Kubernetes AI Associate) and CKIE (Certified Kubernetes Inference
@@ -189,11 +212,87 @@ en:
       href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">Kubestronaut
       FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
       rel="noopener">Kubestronaut program</a>).
-  - q: "Can I cancel or get a refund after buying?"
+  - q: "What is the CARE program?"
+    group: Renewal and Kubestronaut
+    id: care
     a: >-
-      An exam can be refunded only within three business days of purchase and before you schedule or take
-      it. Self-paced e-learning courses can be refunded within three days if you have not completed them,
-      and instructor-led training (live classes on a set schedule) needs a request at least 14 days before
-      the class, with a 3% processing fee deducted. Requests go through the <a href="https://trainingsupport.linuxfoundation.org" target="_blank" rel="noopener">training support portal</a> with your LF account.
-      The official policies do not mention refunding the difference if a bigger discount appears after you
-      buy (<a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-refund-policy" target="_blank" rel="noopener">exam refund policy</a>, <a href="https://training.linuxfoundation.org/about/faqs/payments-faq/" target="_blank" rel="noopener">payments FAQ</a>).
+      CARE (Certification Advancement &amp; Recertification Experience) is a Linux Foundation program that started on
+      January 1, 2026. When you earn or recertify a higher-level certification, the lower-level certifications you earned
+      before become current again, and their expiration dates are aligned. In the paths the Linux Foundation lists, CKA or
+      CKAD links to KCNA, CKNE links to CKA and KCNA, and LFCS links to LFCA. CKS links to KCSA and CKA, so earning or
+      recertifying CKS also brings back KCNA through CKA. Each link started on a different date: CKA or CKAD to KCNA and CKS
+      to KCSA on January 1, 2026, CKS to CKA on June 18, LFCS to LFCA on August 1, and CKNE to CKA and KCNA on November 1.
+      CARE applies only when the higher-level certification is earned or recertified on or after that date. An expired
+      lower-level certification comes back as long as you earned it before, but you cannot get a certification you have
+      never held. If you earned the certifications under different Linux Foundation accounts, this is not automatic: send
+      Linux Foundation Support all the accounts you used and ask them to link the accounts. The new expiration dates take a
+      few business days to appear, and then show in the Linux Foundation training portal and on your Credly badges
+      (<a href="https://training.linuxfoundation.org/care-program/" target="_blank" rel="noopener">CARE program</a>).
+  - q: "Can I keep Kubestronaut by renewing only CKS and CKAD?"
+    group: Renewal and Kubestronaut
+    id: kubestronaut-renew
+    a: >-
+      Yes, if you renew before February 15, 2027. Under the <a href="#care">CARE program</a>, renewing CKS brings KCSA, CKA,
+      and KCNA back to current, and you renew CKAD directly, so two exams keep all five Kubestronaut certifications
+      current. You must have earned KCSA, CKA, and KCNA before, and CKA is covered only when CKS is earned or recertified
+      on or after June 18, 2026. The Kubestronaut title lasts only until the end of the year in which the first of your
+      five certifications expires, so it is a good idea to plan your renewals around the CKS and CKAD expiration dates.
+      From February 15, 2027, however, new Kubestronauts also need CKNE. According to a notice the Linux Foundation
+      Education team sent to affiliate partners on November 12, current Kubestronauts also need to pass CKNE when they renew
+      on or after February 15, 2027; the Kubestronaut FAQ only says that CKNE joins the requirements from that date and does
+      not yet cover renewals by current holders. No higher-level certification links to CKNE in CARE, so from then on you
+      renew three exams: CKS, CKAD, and CKNE (<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">Kubestronaut FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank" rel="noopener">Kubestronaut program</a>).
+  - q: "Do I need to renew Golden Kubestronaut?"
+    group: Renewal and Kubestronaut
+    a: >-
+      No. Once you earn Golden Kubestronaut, you keep the title without renewing, and you do not need to pass new
+      CNCF certifications when they are released. From February 15, 2027, CKNE is also required to earn Golden, but
+      this does not apply to people who already hold the Golden title. Even if your Kubestronaut title expires, the Golden title and most
+      Golden benefits stay. The exception is the THRIVE-ONE subscription, which requires a current Kubestronaut
+      title, and you also lose Kubestronaut benefits such as the yearly 50%-off certification coupons. To keep
+      those, renew your Kubestronaut title on time as described in the <a href="#kubestronaut-renew">Kubestronaut renewal question</a>. According to the Linux Foundation notice
+      mentioned there, renewals on or after February 15, 2027 also need CKNE (<a
+      href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/" target="_blank" rel="noopener">Kubestronaut
+      FAQ</a>, <a href="https://training.linuxfoundation.org/resources/kubestronaut-program/" target="_blank"
+      rel="noopener">Kubestronaut program</a>).
+  - q: "Can I merge multiple Linux Foundation accounts?"
+    group: Linux Foundation accounts
+    id: account-merge
+    a: >-
+      Yes, but merging does not move training course or certification exam records to another account, so for training and
+      certifications a merge has practically no effect. Certifications you have already earned can be recognized together for
+      Kubestronaut and the CARE program without merging, as explained in the <a href="#account-certs">question on certifications across accounts</a>.
+      A merge is requested from Linux Foundation support when you have more than one account, for example a personal account and a work
+      account, and the training course and certification exam records are not moved between accounts (<a href="https://app.lfx.dev/docs/account/identities#merge-two-lfx-accounts" target="_blank" rel="noopener">LFX account docs</a>).
+      Accounts with active training purchases or exams cannot be merged at all (<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925407#:~:text=we%20cannot%20merge%20usernames%20with%20active%20training%20purchases%20or%20exams" target="_blank" rel="noopener">Linux Foundation account help</a>), and training and
+      certification purchases are tied to the username, so they do not transfer to a newly created account either (<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925186#:~:text=Training%20and%20Certification%20purchases%20will%20NOT%20transfer" target="_blank" rel="noopener">Linux Foundation SSO FAQ</a>).
+      I could not find any procedure in the official documents for handing a purchase over to another account, so an exam or course you
+      have already bought will most likely stay on the account you bought it with. I also found no official guidance on which account an
+      unredeemed voucher (a purchase code you enter when signing up for an exam) has to be redeemed on. The Linux Foundation policies
+      say that an employer buying vouchers for its staff controls who receives them (<a href="https://training.linuxfoundation.org/about/policies/#:~:text=control%20who%20receives%20those%20vouchers" target="_blank" rel="noopener">LF Education policies</a>), and the contract
+      between your company and the Linux Foundation may add conditions, so check with whoever gave you the voucher before you redeem it.
+  - q: "Can certifications earned on different Linux Foundation accounts be recognized together?"
+    group: Linux Foundation accounts
+    id: account-certs
+    a: >-
+      Yes. Without merging, you can keep your accounts as they are, gather the details of each one, and ask to have the certifications
+      across them recognized together for Kubestronaut and the CARE program. Where you ask depends on the program. For Kubestronaut,
+      email kubestronaut@cncf.io with all the LFIDs (Linux Foundation usernames) or email addresses you used, and CNCF says it should be
+      able to take the certifications across those accounts into account manually (<a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/#i-have-passed-certifications-in-2-different-linux-foundation-accounts" target="_blank" rel="noopener">Kubestronaut FAQ</a>). The <a href="#care">CARE program</a>
+      is not applied automatically when your certifications were earned on different accounts, but Linux Foundation Support links the
+      accounts and processes them manually once you send them the details of every account you used (<a href="https://training.linuxfoundation.org/care-program/#:~:text=I%20passed%20CARE%2Deligible%20exams%20using%20different%20Linux%20Foundation%20accounts" target="_blank" rel="noopener">CARE program FAQ</a>). And if
+      your badges on Credly, the digital badge service, were issued to different email addresses, register all of those addresses on
+      one Credly account and the badges show on one profile. Credly says that removing an email address used to issue a badge may affect
+      how that badge is associated with your profile, so keep the registered addresses as they are (<a href="https://support.credly.com/hc/en-us/articles/360021220951-Can-I-add-multiple-emails-to-my-account" target="_blank" rel="noopener">Credly help</a>).
+  - q: "Can I change the primary email of my Linux Foundation account?"
+    group: Linux Foundation accounts
+    id: account-email
+    a: >-
+      Yes. Add another email address to the account, verify it, and select Make Primary to make it your primary email, so you do not
+      need to merge accounts (<a href="https://app.lfx.dev/docs/account/settings#email-settings" target="_blank" rel="noopener">LFX account settings docs</a>).
+      However, one email address can be linked to only one account, so an address already linked to another account is not added, and
+      you are asked to contact Linux Foundation support instead (<a href="https://app.lfx.dev/docs/account/identities#:~:text=A%20single%20identity%20can%20only%20be%20linked%20to%20one%20LFX%20account" target="_blank" rel="noopener">LFX account docs</a>).
+      As described in the <a href="#account-merge">account merge question</a>, purchases are tied to the username, so they should stay with the account after the email
+      change. If you lose access to the primary email and can no longer log in or reset your password, you have to prove account
+      ownership to support with account details and purchase receipts (<a href="https://linuxfoundation.atlassian.net/wiki/spaces/LP/pages/160925186#:~:text=proof%20of%20account%20ownership" target="_blank" rel="noopener">Linux Foundation SSO FAQ</a>),
+      so if you expect to lose access to that email soon, change it before that happens.

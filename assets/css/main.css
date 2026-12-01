@@ -734,6 +734,16 @@ body {
     border-bottom: 1px solid var(--border);
 }
 
+.page .promo-faq .promo-faq-group {
+    margin: 1.8em 0 0.4em;
+    font-size: 0.95em;
+    color: var(--secondary);
+}
+
+.page .promo-faq .promo-faq-group:first-child {
+    margin-top: 0.6em;
+}
+
 .promo-faq summary {
     cursor: pointer;
     padding: 0.7em 0;
