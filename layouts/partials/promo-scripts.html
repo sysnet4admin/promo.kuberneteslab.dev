@@ -125,15 +125,5 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     chart.addEventListener('pointerleave', hide);
   });
-
-  // FAQ 항목 링크(#care 등)로 들어오면 그 항목을 펼친다.
-  function openFaqFromHash() {
-    var id = decodeURIComponent(location.hash.slice(1));
-    if (!id) return;
-    var el = document.getElementById(id);
-    if (el && el.tagName === 'DETAILS' && el.closest('.promo-faq')) el.open = true;
-  }
-  openFaqFromHash();
-  window.addEventListener('hashchange', openFaqFromHash);
 });
 </script>
