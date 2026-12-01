@@ -65,11 +65,14 @@ document.addEventListener('DOMContentLoaded', function () {
   openFaqFromHash();
   window.addEventListener('hashchange', openFaqFromHash);
 
-  // FAQ 답변 끝의 "이 질문 링크 복사" 버튼. 복사가 안 되는 환경이면 주소창의 #만 바꿔 직접 복사하게 한다.
+  // FAQ 답변 끝의 "질문과 링크 복사" 버튼. 미리보기 카드는 질문마다 같으므로 질문 문장을 링크 위 줄에 함께 복사한다.
+  // 복사가 안 되는 환경이면 주소창의 #만 바꿔 직접 복사하게 한다.
   document.querySelectorAll('.promo-faq-link[data-faq-link]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var id = btn.getAttribute('data-faq-link');
+      var summary = btn.closest('details').querySelector('summary');
       var url = location.origin + location.pathname + '#' + id;
+      var text = (summary ? summary.textContent.trim() + '\n' : '') + url;
       var done = function () {
         var original = btn.textContent;
         btn.textContent = btn.getAttribute('data-copied-label') || 'Copied';
@@ -80,7 +83,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }, 1500);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done, function () { history.replaceState(null, '', '#' + id); });
+        navigator.clipboard.writeText(text).then(done, function () { history.replaceState(null, '', '#' + id); });
       } else {
         history.replaceState(null, '', '#' + id);
       }

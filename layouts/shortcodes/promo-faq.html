@@ -15,7 +15,7 @@
 <summary>{{ .q }}</summary>
 <p>{{ .a | safeHTML }}</p>
 {{- with .id }}
-<button type="button" class="promo-faq-link" data-faq-link="{{ . }}" data-copied-label="{{ cond $ko "링크를 복사했습니다" "Link copied" }}">{{ cond $ko "이 질문 링크 복사" "Copy link to this question" }}</button>
+<button type="button" class="promo-faq-link" data-faq-link="{{ . }}" data-copied-label="{{ cond $ko "질문과 링크를 복사했습니다" "Question and link copied" }}">{{ cond $ko "질문과 링크 복사" "Copy question and link" }}</button>
 {{- end }}
 </details>
 {{- end }}
