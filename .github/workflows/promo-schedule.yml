@@ -31,7 +31,9 @@ jobs:
           python3 scripts/scheduled_promo.py apply
 
       - name: 행사 경계 재배포
-        # deploy.yml의 하루 3번 cron은 몇 시간씩 늦게 돌아서 행사 시작과 종료 반영을 여기서 매시간 확인한다
+        # deploy.yml의 하루 3번 cron은 몇 시간씩 늦게 돌아서 행사 시작과 종료 반영을 여기서 매시간 확인한다.
+        # 앞 단계가 실패해도 돈다
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/boundary_deploy.py

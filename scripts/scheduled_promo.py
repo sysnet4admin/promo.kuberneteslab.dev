@@ -7,6 +7,10 @@
              --page https://.../a/ --page https://.../b/ --fx 1325.28 2026-10-26 | gh secret set PENDING_PROMO
   apply  워크플로가 매시간 실행한다. 시작 시각이 지났고 history.yaml에 아직 없는 항목만 적용한다.
 
+이미 있는 항목을 고치는 변경(값이나 문구 수정)은 새 행사 이름이 없으므로 --marker와 --name을 준다.
+  --marker  변경분이 history.yaml에 더하는 문자열. 이 문자열이 이미 있으면 적용된 것으로 보고 건너뛴다
+  --name    적용 뒤 로그에 쓸 이름
+
 변경분 안의 자리표시자는 적용할 때 채운다.
   __LF_PAGE__, __LF_PAGE_ENC__  --page 목록에서 처음으로 열린 주소(뒤의 것은 URL 인코딩)
                                 200이어도 암호 입력 화면이거나 다른 주소로 넘어가면 열리지 않은 것으로 본다
@@ -37,17 +41,28 @@ def pack(a):
     if not patch:
         sys.exit("변경분이 없다")
     message = git("log", "-1", "--format=%B", a.ref).strip()
-    names = [l.split('"')[1] for l in patch.splitlines() if l.startswith('+    name: "')]
-    if len(names) != 1:
-        sys.exit("변경분에서 행사 이름(name)을 하나만 찾아야 한다")
+    if a.marker:
+        added = [l for l in patch.splitlines() if l.startswith("+") and not l.startswith("+++")]
+        if not any(a.marker in l for l in added):
+            sys.exit("--marker 문자열이 변경분의 추가된 줄에 없다")
+        if not a.name:
+            sys.exit("--marker를 쓰면 --name도 준다")
+        name = a.name
+    else:
+        names = [l.split('"')[1] for l in patch.splitlines() if l.startswith('+    name: "')]
+        if len(names) != 1:
+            sys.exit("변경분에서 행사 이름(name)을 하나만 찾아야 한다. 기존 항목 수정이면 --marker와 --name을 준다")
+        name = names[0]
     item = {
-        "name": names[0],
+        "name": name,
         "due": a.due,
         "pages": a.page,
         "fx_fallback": {"usd_krw": a.fx[0], "fx_date": a.fx[1]},
         "message": message,
         "patch": patch,
     }
+    if a.marker:
+        item["marker"] = a.marker
     print(base64.b64encode(json.dumps([item], ensure_ascii=False).encode()).decode())
 
 
@@ -86,7 +101,8 @@ def apply(a):
     now = utc(os.environ["PROMO_NOW"]) if os.environ.get("PROMO_NOW") else dt.datetime.now(dt.timezone.utc)
     applied = []
     for it in sorted(items, key=lambda x: x["due"]):
-        if f'name: "{it["name"]}"' in open(HIST, encoding="utf-8").read():
+        done = it.get("marker") or f'name: "{it["name"]}"'
+        if done in open(HIST, encoding="utf-8").read():
             continue
         if now < utc(it["due"]):
             print("대기 중")
@@ -124,6 +140,8 @@ def main():
     pk.add_argument("--due", required=True)
     pk.add_argument("--page", action="append", required=True)
     pk.add_argument("--fx", nargs=2, required=True, metavar=("USD_KRW", "FX_DATE"))
+    pk.add_argument("--marker")
+    pk.add_argument("--name")
     ap = sub.add_parser("apply")
     ap.add_argument("--dry-run", action="store_true")
     a = p.parse_args()
