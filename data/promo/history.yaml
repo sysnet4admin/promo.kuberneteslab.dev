@@ -847,7 +847,7 @@ promos:
       ko: "컨퍼런스 참석자 혜택 코드이지만 누구나 사용 가능. 번들 50%와 쿠버스트로넛 계열 번들 5종 60%는 참석자에게 메일로 보낸 코드에만 적용"
       en: "Conference attendee benefit code, open to anyone. The 50% bundle offer and the 60% offer on the five Kubestronaut-family bundles apply only to codes emailed to attendees"
   - start: "2026-11-27T00:00:00Z"
-    end: "2026-12-04T23:59:00Z"
+    end: "2026-12-07T23:59:00Z"
     show_from: "2026-11-26T20:00:00Z"
     name: "Black Friday & Cyber Week 2026"
     single: 50
@@ -867,17 +867,17 @@ promos:
         ko: "CKA 자격증 사이버 먼데이 할인 코드 50% (2026, BFCM26CCKR)"
         en: "CKA Cyber Monday 2026 Discount Code: 50% Off (BFCM26CCKR)"
       description:
-        ko: "리눅스 재단 블랙 프라이데이(11월 27~29일)와 사이버 위크(11월 30일~12월 4일) 할인 코드를 정리했습니다. CKA 같은 단일 자격증은 BFCM26CCKR로 50%, 번들은 BFCM26BUNKR로 60%, 쿠버스트로넛 번들은 BFCM26K8SKR로 50%이고 한국 시간 12월 5일 08:59까지 사용할 수 있습니다."
-        en: "Linux Foundation Black Friday (Nov 27-29) and Cyber Week (Nov 30-Dec 4) discount codes. Single certifications such as CKA are 50% off with BFCM26CCKR, bundles 60% off with BFCM26BUNKR, and Kubestronaut bundles 50% off with BFCM26K8SKR, until December 4, 23:59 UTC."
+        ko: "리눅스 재단 블랙 프라이데이(11월 27~29일)와 사이버 위크(11월 30일~12월 7일) 할인 코드를 정리했습니다. CKA 같은 단일 자격증은 BFCM26CCKR로 50%, 번들은 BFCM26BUNKR로 60%, 쿠버스트로넛 번들은 BFCM26K8SKR로 50%이고 한국 시간 12월 8일 08:59까지 사용할 수 있습니다."
+        en: "Linux Foundation Black Friday (Nov 27-29) and Cyber Week (Nov 30-Dec 7) discount codes. Single certifications such as CKA are 50% off with BFCM26CCKR, bundles 60% off with BFCM26BUNKR, and Kubestronaut bundles 50% off with BFCM26K8SKR, until December 7, 23:59 UTC."
       q:
         ko: "CKA 사이버 먼데이 2026 할인 코드는?"
         en: "What is the CKA Cyber Monday 2026 discount code?"
       a:
-        ko: "BFCM26CCKR입니다. 단일 자격증 시험이 50% 할인되고 한국 시간 12월 5일 08:59까지 사용할 수 있습니다."
-        en: "BFCM26CCKR. It takes 50% off single certification exams until December 4, 23:59 UTC (December 5, 08:59 KST)."
+        ko: "BFCM26CCKR입니다. 단일 자격증 시험이 50% 할인되고 한국 시간 12월 8일 08:59까지 사용할 수 있습니다."
+        en: "BFCM26CCKR. It takes 50% off single certification exams until December 7, 23:59 UTC (December 8, 08:59 KST)."
     target:
       ko: "사이트 전체(자격증, 번들, 강사 진행 교육, THRIVE-ONE) | THRIVE-ONE 연간 구독(해마다 갱신)과 함께 사면 자격증에만 코드 없이 65%"
       en: "Sitewide (certifications, bundles, instructor-led training, THRIVE-ONE) | Bought with a THRIVE-ONE annual subscription (renews yearly), the certification alone gets 65% off with no code"
     note:
-      ko: "블랙 프라이데이(11월 27~29일)와 사이버 위크(11월 30일~12월 4일)에 코드 하나로 이어서 씀. Power Bundles 60%(BFCM26PBUNKR), 쿠버스트로넛 번들 50%(BFCM26K8SKR), 강사 진행 교육 50%(BFCM26ILTKR, Guaranteed to Run 과정만), THRIVE-ONE 연간 30%(BFCM26TOAKR, 첫 1년), 월간 30%(BFCM26TOMKR, 첫 3개월), MCPA 시험과 AGNTCon + MCPCon(2027년 4월 28~29일, 샌프란시스코) 참가권 묶음 $250 할인(BFCM26MCPAGNTKR). 행사 코드로 산 사람은 2027년에 쓸 수 있는 $100 바우처를 받음"
-      en: "Black Friday (Nov 27-29) and Cyber Week (Nov 30-Dec 4) share the same codes. Power Bundles 60% (BFCM26PBUNKR), Kubestronaut bundles 50% (BFCM26K8SKR), instructor-led training 50% (BFCM26ILTKR, Guaranteed to Run courses only), THRIVE-ONE annual 30% (BFCM26TOAKR, first year), monthly 30% (BFCM26TOMKR, first 3 months), MCPA exam + AGNTCon & MCPCon pass bundle (Apr 28-29, 2027, San Francisco) $250 off (BFCM26MCPAGNTKR). Buyers using an event code get a $100 voucher for 2027"
+      ko: "블랙 프라이데이(11월 27~29일)와 사이버 위크(11월 30일~12월 4일)에 코드 하나로 이어서 씀. Power Bundles 60%(BFCM26PBUNKR), 쿠버스트로넛 번들 50%(BFCM26K8SKR), 강사 진행 교육 50%(BFCM26ILTKR, Guaranteed to Run 과정만), THRIVE-ONE 연간 30%(BFCM26TOAKR, 첫 1년), 월간 30%(BFCM26TOMKR, 첫 3개월), MCPA 시험과 AGNTCon + MCPCon(2027년 4월 28~29일, 샌프란시스코) 참가권 묶음 $250 할인(BFCM26MCPAGNTKR). 행사 코드로 산 사람은 2027년에 쓸 수 있는 $100 바우처를 받음. 12월 4일 종료 예정이었다가 7일까지 연장"
+      en: "Black Friday (Nov 27-29) and Cyber Week (Nov 30-Dec 4) share the same codes. Power Bundles 60% (BFCM26PBUNKR), Kubestronaut bundles 50% (BFCM26K8SKR), instructor-led training 50% (BFCM26ILTKR, Guaranteed to Run courses only), THRIVE-ONE annual 30% (BFCM26TOAKR, first year), monthly 30% (BFCM26TOMKR, first 3 months), MCPA exam + AGNTCon & MCPCon pass bundle (Apr 28-29, 2027, San Francisco) $250 off (BFCM26MCPAGNTKR). Buyers using an event code get a $100 voucher for 2027. Extended from Dec 4 to Dec 7"
