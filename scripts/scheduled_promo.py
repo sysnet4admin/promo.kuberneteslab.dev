@@ -5,7 +5,7 @@
   pack   로컬 브랜치의 변경분으로 비밀값 내용을 만든다(표준 출력, base64).
          python3 scripts/scheduled_promo.py pack --ref octflash26 --due 2026-10-28T00:00:00Z \
              --page https://.../a/ --page https://.../b/ --fx 1325.28 2026-10-26 | gh secret set PENDING_PROMO
-  apply  워크플로가 매시간 실행한다. 시작 시각이 지났고 history.yaml에 아직 없는 항목만 적용한다.
+  apply  워크플로가 15분마다 실행한다. 시작 시각이 지났고 history.yaml에 아직 없는 항목만 적용한다.
 
 이미 있는 항목을 고치는 변경(값이나 문구 수정)은 새 행사 이름이 없으므로 --marker와 --name을 준다.
   --marker  변경분이 history.yaml에 더하는 문자열. 이 문자열이 이미 있으면 적용된 것으로 보고 건너뛴다

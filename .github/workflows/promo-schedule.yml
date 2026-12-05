@@ -5,7 +5,8 @@ name: 예약한 행사 적용
 # 같은 실행에서 history.yaml의 행사 경계(show_from, start, end)가 마지막 배포 뒤에 지났으면 배포를 실행한다.
 on:
   schedule:
-    - cron: '17 * * * *'
+    # 15분마다. GitHub 예약 실행은 부하가 높으면 늦거나 빠지므로(정각과 15분 단위가 붐빈다) 시도를 늘리고 붐비는 분을 피한다
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,7 +32,7 @@ jobs:
           python3 scripts/scheduled_promo.py apply
 
       - name: 행사 경계 재배포
-        # deploy.yml의 하루 3번 cron은 몇 시간씩 늦게 돌아서 행사 시작과 종료 반영을 여기서 매시간 확인한다.
+        # deploy.yml의 하루 3번 cron은 몇 시간씩 늦게 돌아서 행사 시작과 종료 반영을 여기서 15분마다 확인한다.
         # 앞 단계가 실패해도 돈다
         if: always()
         env:

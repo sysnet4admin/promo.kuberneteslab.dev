@@ -1,7 +1,7 @@
 """행사 경계 시각이 지나면 배포를 실행한다.
 
 행사 제목, 설명, 배너처럼 기간에 따라 바뀌는 내용은 빌드할 때 정해진다. deploy.yml의 매일 3번 cron은
-GitHub 예약 실행이 몇 시간씩 늦어서 행사 시작과 종료 반영이 늦는다. 매시간 도는 promo-schedule 워크플로가
+GitHub 예약 실행이 몇 시간씩 늦어서 행사 시작과 종료 반영이 늦는다. 15분마다 도는 promo-schedule 워크플로가
 이 스크립트를 실행해 history.yaml의 show_from, start, end 가운데 마지막 배포 뒤에 지난 시각이 있으면
 deploy.yml을 실행한다.
 
