@@ -284,6 +284,23 @@ body {
     margin-bottom: 0.6em;
 }
 
+.promo-banner-countdown {
+    font-size: 0.9em;
+    color: var(--promo-accent);
+    margin: -0.3em 0 0.7em;
+}
+
+.promo-banner-countdown[hidden] {
+    display: none;
+}
+
+.promo-countdown-value {
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+    font-size: 1.15em;
+    margin-left: 0.2em;
+}
+
 .promo-code-row {
     display: flex;
     align-items: center;

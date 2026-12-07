@@ -16,14 +16,42 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  function endPromoBanner(el) {
+    el.hidden = true;
+    var none = document.querySelector('.promo-banner--none');
+    if (none) none.hidden = false;
+  }
+
   document.querySelectorAll('[data-promo-end]').forEach(function (el) {
     var end = Date.parse(el.getAttribute('data-promo-end'));
-    if (!isNaN(end) && Date.now() > end) {
-      el.hidden = true;
-      var none = document.querySelector('.promo-banner--none');
-      if (none) none.hidden = false;
-    }
+    if (!isNaN(end) && Date.now() > end) endPromoBanner(el);
   });
+
+  // 행사 배너의 남은 시간. 1초마다 줄이고 0이 되면 재배포를 기다리지 않고 배너를 내린다.
+  var countdowns = Array.prototype.slice.call(document.querySelectorAll('.promo-banner-countdown')).map(function (box) {
+    var banner = box.closest('[data-promo-end]');
+    return { box: box, banner: banner, end: banner ? Date.parse(banner.getAttribute('data-promo-end')) : NaN };
+  }).filter(function (c) { return !isNaN(c.end) && !c.banner.hidden; });
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function tickCountdowns() {
+    var now = Date.now();
+    countdowns.forEach(function (c) {
+      var left = Math.floor((c.end - now) / 1000);
+      if (left <= 0) {
+        if (!c.banner.hidden) endPromoBanner(c.banner);
+        return;
+      }
+      var d = Math.floor(left / 86400), h = Math.floor(left % 86400 / 3600);
+      var m = Math.floor(left % 3600 / 60), s = left % 60;
+      var hms = pad2(h) + ':' + pad2(m) + ':' + pad2(s);
+      c.box.querySelector('.promo-countdown-value').textContent = d > 0 ? d + c.box.getAttribute('data-day-label') + ' ' + hms : hms;
+      c.box.hidden = false;
+    });
+  }
+  if (countdowns.length) {
+    tickCountdowns();
+    setInterval(tickCountdowns, 1000);
+  }
 
   var search = document.getElementById('promo-search');
   if (search) {
