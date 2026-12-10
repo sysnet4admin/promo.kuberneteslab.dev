@@ -38,6 +38,11 @@
     {{- with .target }}
     <div class="promo-banner-target">{{ index . (cond $ko "ko" "en") }}</div>
     {{- end }}
+    {{- /* 공지된 마감 뒤에도 코드가 적용되면(grace_note) 기간 줄 대신 그 문구를 보이고 남은 시간은 두지 않는다.
+         이때 end는 화면 표시를 끝낼 시각이라 마감처럼 보이면 안 된다 */ -}}
+    {{- with .grace_note }}
+    <div class="promo-banner-period">{{ index . $lang }}</div>
+    {{- else }}
     {{- if $ko }}
     <div class="promo-banner-period">기간: {{ $start.Format "2006-01-02" }} ~ {{ $end.Format "01-02" }} (마감 {{ $end.Format "1월 2일 15:04" }} UTC, 한국 시간 {{ $kst.Format "1월 2일 15:04" }})</div>
     {{- else }}
@@ -45,6 +50,7 @@
     {{- end }}
     {{- /* 남은 시간은 브라우저가 1초마다 채운다. 스크립트가 없으면 숨겨진 채로 두고 위 기간 줄만 보인다 */}}
     <div class="promo-banner-countdown" role="timer" aria-live="off" data-day-label="{{ cond $ko "일" "d" }}" hidden>{{ cond $ko "남은 시간" "Time left" }} <strong class="promo-countdown-value"></strong></div>
+    {{- end }}
     {{- if gt (len $rows) 1 }}
     <div class="promo-code-rows">
     {{- end }}

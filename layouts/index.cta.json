@@ -17,6 +17,8 @@
       "bundle" (default 0 $best.bundle)
       "end" ((time.AsTime $best.end).Format "2006-01-02T15:04:05Z07:00")
   -}}
+  {{- /* 공지된 마감 뒤에도 코드가 적용되는 기간이면 블로그 배너가 남은 시간과 날짜 대신 그 사실을 보인다 */ -}}
+  {{- if $best.grace_note }}{{ $p = merge $p (dict "grace" true) }}{{ end -}}
   {{- $out = merge $out (dict "promo" $p) -}}
 {{- end -}}
 {{ $out | jsonify (dict "indent" "  ") }}
