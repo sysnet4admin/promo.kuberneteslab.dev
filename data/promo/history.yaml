@@ -849,7 +849,7 @@ promos:
       ko: "컨퍼런스 참석자 혜택 코드이지만 누구나 사용 가능. 번들 50%와 쿠버스트로넛 계열 번들 5종 60%는 참석자에게 메일로 보낸 코드에만 적용"
       en: "Conference attendee benefit code, open to anyone. The 50% bundle offer and the 60% offer on the five Kubestronaut-family bundles apply only to codes emailed to attendees"
   - start: "2026-11-27T00:00:00Z"
-    end: "2026-12-13T23:59:00Z"
+    end: "2026-12-09T23:59:00Z"
     show_from: "2026-11-26T20:00:00Z"
     name: "Black Friday & Cyber Week 2026"
     single: 50
@@ -864,9 +864,6 @@ promos:
     kubestronaut: 50
     code_kubestronaut: "BFCM26K8SKR"
     link: "/go/lf-cyberweek26"
-    grace_note:
-      ko: "기간: 2026-11-27 ~ 12-09. 리눅스 재단이 안내한 KR 코드 연장 마감(한국 시간 12월 10일 08:59)은 지났지만 12월 12일 오전 4시 54분에 확인했을 때 결제 화면에서 코드가 아직 적용되었습니다."
-      en: "Period: Nov 27 - Dec 9, 2026. The extended deadline for the KR codes (Dec 9, 23:59 UTC) has passed, but when I checked on Dec 11 at 19:54 UTC the codes still worked at checkout."
     seo:
       title:
         ko: "CKA 자격증 사이버 먼데이 할인 코드 50% (2026, BFCM26CCKR)"
