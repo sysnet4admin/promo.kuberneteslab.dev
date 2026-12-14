@@ -1,6 +1,6 @@
 ---
-title: "Linux Foundation Certification Discount Codes (CKA, CKS, MCPA, and more)"
-description: "The year-round 30% discount code for Linux Foundation certification exams, plus occasional promotions. It covers the whole catalog, including CKA, CKAD, CKS, and MCPA. Compared with buying each certification separately at list price, certification bundles cost up to about 40% less with the code."
+title: "Linux Foundation Certification Exam Discount Codes (CKA, CKS, MCPA, and more)"
+description: "The year-round 30% discount code for Linux Foundation certification exams, plus occasional promotions. It covers the whole catalog, including CKA, CKAD, CKS, and MCPA, and brings the CKA exam from $445 to $311.50. Compared with buying each certification separately at list price, certification bundles cost up to about 40% less with the code."
 images:
   - /images/og-promo-en-logos.png
 date: 2026-09-15T00:00:00+09:00
@@ -21,6 +21,7 @@ lastmod: 2026-10-19T00:00:00+09:00
       <code class="promo-code" id="promo-code-standing">KUBELAB30</code>
       <button class="promo-copy-btn" data-copy-target="promo-code-standing" data-copied-label="Copied">Copy</button>
     </div>
+    <div class="promo-banner-note">CKA exam: $445 list price, $311.50 with the code</div>
     <div class="promo-banner-links">
       <a class="promo-banner-link" href="/go/lf-cka" target="_blank" rel="noopener sponsored">Go to the CKA exam page →</a>
       <a class="promo-banner-link promo-banner-link--sub" href="/go/lf" target="_blank" rel="noopener sponsored">Browse the full catalog →</a>

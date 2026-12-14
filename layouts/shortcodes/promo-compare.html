@@ -1,4 +1,4 @@
-{{- /* 사이버 위크가 진행 중이면 그 할인으로 계산한 CKA 결제액만 내고, 아니면 지난 사이버 위크 할인율과 비교한다. */ -}}
+{{- /* 사이버 위크가 진행 중이면 그 할인으로 계산한 CKA 시험 결제액만 내고, 아니면 지난 사이버 위크 할인율과 비교한다. */ -}}
 {{- $d := hugo.Data.promo.history -}}
 {{- $ko := eq .Page.Language.Lang "ko" -}}
 {{- $nowU := now.Unix -}}
@@ -20,22 +20,25 @@
   {{- $inWeek := or (eq (int $t.Month) 12) (and (eq (int $t.Month) 11) (ge $t.Day 20)) -}}
   {{- if and .single $inWeek (ge .single 50) (lt $t.Unix $nowU) (ge $t.Year $cyYear) }}{{ $cyYear = $t.Year }}{{ $cyber = .single }}{{ end -}}
 {{- end -}}
-{{- $usdNow := int (math.Round (mul (float $list) (sub 1.0 (div (float $rate) 100.0)))) -}}
-{{- $krwNow := mul (math.Round (div (mul $usdNow $fx) 100.0)) 100 -}}
+{{- /* 달러는 센트까지 둔다($311.50). 정수면 소수점 없이 낸다 */ -}}
+{{- $usdNowF := mul (float $list) (sub 1.0 (div (float $rate) 100.0)) -}}
+{{- $usdNow := cond (eq $usdNowF (math.Floor $usdNowF)) (printf "%.0f" $usdNowF) (printf "%.2f" $usdNowF) -}}
+{{- $krwNow := mul (math.Round (div (mul $usdNowF $fx) 100.0)) 100 -}}
 {{- $cw := partial "promo-cyber.html" . -}}
 {{- if $cw.active -}}
 {{- if $ko -}}
-이 {{ $rate }}% 할인을 적용하면 CKA 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.
+이 {{ $rate }}% 할인을 적용하면 CKA 시험 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.
 {{- else -}}
-At {{ $rate }}% off, CKA costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}).
+At {{ $rate }}% off, the CKA exam costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}).
 {{- end -}}
 {{- else if $cyber -}}
-{{- $usdCy := int (math.Round (mul (float $list) (sub 1.0 (div (float $cyber) 100.0)))) -}}
-{{- $krwCy := mul (math.Round (div (mul $usdCy $fx) 100.0)) 100 -}}
+{{- $usdCyF := mul (float $list) (sub 1.0 (div (float $cyber) 100.0)) -}}
+{{- $usdCy := cond (eq $usdCyF (math.Floor $usdCyF)) (printf "%.0f" $usdCyF) (printf "%.2f" $usdCyF) -}}
+{{- $krwCy := mul (math.Round (div (mul $usdCyF $fx) 100.0)) 100 -}}
 {{- $diff := sub $krwNow $krwCy -}}
 {{- if $ko -}}
-{{ if $active }}지금 진행 중인 프로모션의 {{ $rate }}% 할인을 적용하면 CKA 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.{{ else }}지금은 진행 중인 프로모션이 없으므로 상시 할인 30%를 적용하면 CKA 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.{{ end }} 같은 CKA를 {{ $cyYear }}년 사이버 위크 할인율인 {{ $cyber }}%로 계산하면 {{ lang.FormatNumber 0 $krwCy }}원(${{ $usdCy }})이 되어 최근 확인한 환율({{ lang.FormatNumber 0 $fx }}원) 기준으로 지금 결제액과 {{ lang.FormatNumber 0 $diff }}원 정도 차이가 납니다.
+{{ if $active }}지금 진행 중인 프로모션의 {{ $rate }}% 할인을 적용하면 CKA 시험 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.{{ else }}지금은 진행 중인 프로모션이 없으므로 상시 할인 30%를 적용하면 CKA 시험 결제액은 {{ lang.FormatNumber 0 $krwNow }}원(${{ $usdNow }})입니다.{{ end }} 같은 CKA 시험을 {{ $cyYear }}년 사이버 위크 할인율인 {{ $cyber }}%로 계산하면 {{ lang.FormatNumber 0 $krwCy }}원(${{ $usdCy }})이 되어 최근 확인한 환율({{ lang.FormatNumber 0 $fx }}원) 기준으로 지금 결제액과 {{ lang.FormatNumber 0 $diff }}원 정도 차이가 납니다.
 {{- else -}}
-{{ if $active }}With the current promotion, CKA costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}) at {{ $rate }}% off.{{ else }}No promotion is running, so with the year-round 30% code CKA costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}).{{ end }} At the {{ $cyYear }} Cyber Week rate of {{ $cyber }}% it would be ${{ $usdCy }} (KRW {{ lang.FormatNumber 0 $krwCy }}), about KRW {{ lang.FormatNumber 0 $diff }} less than paying now at the most recently checked rate of {{ lang.FormatNumber 0 $fx }} won per dollar.
+{{ if $active }}With the current promotion, the CKA exam costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}) at {{ $rate }}% off.{{ else }}No promotion is running, so with the year-round 30% code the CKA exam costs ${{ $usdNow }} (KRW {{ lang.FormatNumber 0 $krwNow }}).{{ end }} At the {{ $cyYear }} Cyber Week rate of {{ $cyber }}% it would be ${{ $usdCy }} (KRW {{ lang.FormatNumber 0 $krwCy }}), about KRW {{ lang.FormatNumber 0 $diff }} less than paying now at the most recently checked rate of {{ lang.FormatNumber 0 $fx }} won per dollar.
 {{- end -}}
 {{- end -}}

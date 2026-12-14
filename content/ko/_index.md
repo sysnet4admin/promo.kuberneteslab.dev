@@ -1,6 +1,6 @@
 ---
-title: "리눅스 재단 자격증 할인 코드 (CKA, CKS, MCPA 등)"
-description: "리눅스 재단 자격증 시험의 상시 30% 할인 코드와 비정기 프로모션을 정리했습니다. 코드는 CKA, CKAD, CKS, MCPA 등 카탈로그 전체에 적용됩니다. 자격증 번들에 사용하면 번들 자체 할인과 합쳐져 같은 자격증을 하나씩 정가로 살 때보다 최대 40% 정도 적게 듭니다."
+title: "리눅스 재단 자격증 시험 할인 코드 (CKA, CKS, MCPA 등)"
+description: "리눅스 재단 자격증 시험의 상시 30% 할인 코드와 비정기 프로모션을 정리했습니다. 코드는 CKA, CKAD, CKS, MCPA 등 카탈로그 전체에 적용되는데 CKA 시험 응시료라면 정가 $445(약 60만 원)가 $311.50(약 42만 원)이 됩니다. 자격증 번들에 사용하면 번들 자체 할인과 합쳐져 같은 자격증을 하나씩 정가로 살 때보다 최대 40% 정도 적게 듭니다."
 images:
   - /images/og-promo-ko-logos.png
 date: 2026-09-15T00:00:00+09:00
@@ -21,6 +21,7 @@ lastmod: 2026-10-19T00:00:00+09:00
       <code class="promo-code" id="promo-code-standing">KUBELAB30</code>
       <button class="promo-copy-btn" data-copy-target="promo-code-standing" data-copied-label="복사됨">복사</button>
     </div>
+    <div class="promo-banner-note">CKA 시험 응시료: 정가 $445(약 60만 원) → 코드 적용 $311.50(약 42만 원)</div>
     <div class="promo-banner-links">
       <a class="promo-banner-link" href="/go/lf-cka" target="_blank" rel="noopener sponsored">CKA 시험 페이지로 이동 →</a>
       <a class="promo-banner-link promo-banner-link--sub" href="/go/lf" target="_blank" rel="noopener sponsored">전체 카탈로그 보기 →</a>
