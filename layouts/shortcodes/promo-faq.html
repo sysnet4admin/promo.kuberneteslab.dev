@@ -29,20 +29,20 @@
     {{- with $seo.q }}
     {
       "@type": "Question",
-      "name": {{ . | jsonify }},
+      "name": {{ . | jsonify | safeJS }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": {{ $seo.a | plainify | jsonify }}
+        "text": {{ $seo.a | plainify | jsonify | safeJS }}
       }
     }{{ if $items }},{{ end }}
     {{- end }}
     {{- range $i, $e := $items }}{{ if $i }},{{ end }}
     {
       "@type": "Question",
-      "name": {{ $e.q | jsonify }},
+      "name": {{ $e.q | jsonify | safeJS }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": {{ $e.a | plainify | jsonify }}
+        "text": {{ $e.a | plainify | jsonify | safeJS }}
       }
     }
     {{- end }}
