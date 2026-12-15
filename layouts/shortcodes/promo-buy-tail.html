@@ -1,6 +1,12 @@
 {{- /* 결제 시기 설명의 마지막 문장. 사이버 위크가 진행 중이면 내지 않는다. */ -}}
 {{- $c := partial "promo-cyber.html" . -}}
-{{- if not $c.active -}}
+{{- if and (not $c.active) (not $c.near) -}}
+{{- if eq .Page.Language.Lang "ko" -}}
+이 차액은 다음 사이버 위크까지 {{ $c.months }}개월 정도 기다려야 아낄 수 있는 금액입니다. <strong>따라서 시험을 다음 사이버 위크 뒤에 보실 계획일 때만 그때까지 기다렸다가 결제하시면 됩니다.</strong>
+{{- else -}}
+That difference is what you save by waiting about {{ $c.months }} months for the next Cyber Week. <strong>So wait and buy then only if you plan to sit the exam after the next Cyber Week.</strong>
+{{- end -}}
+{{- else if not $c.active -}}
 {{- if eq .Page.Language.Lang "ko" -}}
 <strong>시험을 곧 봐야 한다면 진행 중인 프로모션이나 상시 할인을 바로 사용하시면 됩니다.</strong>
 {{- else -}}

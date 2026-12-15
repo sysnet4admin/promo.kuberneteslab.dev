@@ -13,6 +13,12 @@
 {{- else -}}
 <strong>Cyber Week is running now, so if you plan to take an exam within the next year, this is a good time to buy.</strong> For the past {{ $nEn }} years this period brought {{ $s }} off single certifications and {{ $b }} off bundles, and this year it again takes {{ $cur.single }}% off single certifications and {{ $cur.bundle }}% off bundles. You have 12 months after purchase to take the exam, so you can buy now and sit the exam once you are ready.
 {{- end -}}
+{{- else if not $c.near -}}
+{{- if $ko -}}
+<strong>{{ $c.last }}년 사이버 위크(Cyber Week)는 끝났고 다음 사이버 위크까지는 {{ $c.months }}개월 정도 남아 있으므로 그 전에 시험을 보실 계획이라면 단일 자격증 {{ $c.buySingle }}%, 번들 {{ $c.buyBundle }}% 이상 할인되는 프로모션이 있을 때 결제하셔도 될 것 같습니다.</strong> {{ $c.last }}년 사이버 위크에는 단일 자격증 {{ $c.lastSingle }}%, 번들 {{ $c.lastBundle }}% 할인이 있었는데 사이버 위크가 아닌 기간에는 단일 자격증 {{ $c.buySingle }}%, 번들 {{ $c.buyBundle }}% 할인이 자주 있었고 이보다 높은 할인은 드물었기 때문입니다.
+{{- else -}}
+<strong>Cyber Week {{ $c.last }} is over and the next one is about {{ $c.months }} months away, so if you plan to sit the exam before then, buying during a promotion with at least {{ $c.buySingle }}% off single certifications or {{ $c.buyBundle }}% off bundles makes sense.</strong> Cyber Week {{ $c.last }} took {{ $c.lastSingle }}% off single certifications and {{ $c.lastBundle }}% off bundles, while outside Cyber Week {{ $c.buySingle }}% off single certifications and {{ $c.buyBundle }}% off bundles came up often and anything higher was rare.
+{{- end -}}
 {{- else -}}
 {{- if $ko -}}
 <strong>시험 일정이 급하지 않다면 11월 말에서 12월 초 사이의 사이버 위크(Cyber Week)까지 기다렸다가 결제하시는 편이 낫습니다.</strong> 최근 {{ $c.years }}년간 해마다 이 기간에 단일 자격증 {{ $s }}, 번들 {{ $b }} 할인이 있었고 자격증은 구매한 뒤 12개월 안에 응시하면 되기 때문입니다.
