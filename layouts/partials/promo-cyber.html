@@ -24,7 +24,12 @@
   {{- end -}}
 {{- end -}}
 {{- /* 다음 사이버 위크까지 남은 개월 수. 올해 사이버 위크가 이미 시작했으면 내년 11월 25일, 아니면 올해 11월 25일을 기준으로 잡는다.
-     3개월 이하(대략 9~11월)면 near다. 그때만 사이버 위크까지 기다리라고 권하고, 그보다 멀면 기다리지 말고 지금 할인을 쓰라고 권한다 */ -}}
+     6개월 이내이고 지금 단일 자격증 할인이 buy_now_single 미만이면 near다. 그때만 사이버 위크까지 기다리라고 권한다.
+     그보다 멀거나 지금 할인 폭이 크면 buy_now_single, buy_now_bundle 이상인 행사에서 결제해도 된다고 권한다 */ -}}
+{{- $curSingle := 30 -}}
+{{- range $d.promos -}}
+  {{- if and .single (le (time.AsTime (or .show_from .start)).Unix $nowU) (gt (time.AsTime .end).Unix $nowU) (gt .single $curSingle) }}{{ $curSingle = .single }}{{ end -}}
+{{- end -}}
 {{- $thisYearDone := false -}}
 {{- $last := 0 -}}
 {{- $lastS := 0 }}{{ $lastB := 0 -}}
@@ -39,4 +44,4 @@
 {{- $nextYear := cond $thisYearDone (add now.Year 1) now.Year -}}
 {{- $next := time.AsTime (printf "%d-11-25T00:00:00Z" $nextYear) -}}
 {{- $months := math.Max 0 (math.Round (div ($next.Sub now).Hours 730.0)) -}}
-{{- return dict "active" $active "last" $last "lastSingle" $lastS "lastBundle" $lastB "buySingle" $d.buy_now_single "buyBundle" $d.buy_now_bundle "months" (int $months) "near" (le $months 3.0) "cur" $cur "years" (len (uniq $years)) "sMin" (int $sMin) "sMax" (int $sMax) "bMin" (int $bMin) "bMax" (int $bMax) -}}
+{{- return dict "active" $active "last" $last "lastSingle" $lastS "lastBundle" $lastB "buySingle" $d.buy_now_single "buyBundle" $d.buy_now_bundle "months" (int $months) "near" (and (le $months 6.0) (lt $curSingle $d.buy_now_single)) "cur" $cur "years" (len (uniq $years)) "sMin" (int $sMin) "sMax" (int $sMax) "bMin" (int $bMin) "bMax" (int $bMax) -}}

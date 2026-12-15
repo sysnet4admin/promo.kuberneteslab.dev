@@ -21,8 +21,8 @@
 {{- end -}}
 {{- else -}}
 {{- if $ko -}}
-<strong>시험 일정이 급하지 않다면 11월 말에서 12월 초 사이의 사이버 위크(Cyber Week)까지 기다렸다가 결제하시는 편이 낫습니다.</strong> 최근 {{ $c.years }}년간 해마다 이 기간에 단일 자격증 {{ $s }}, 번들 {{ $b }} 할인이 있었고 자격증은 구매한 뒤 12개월 안에 응시하면 되기 때문입니다.
+<strong>{{ if ge $c.months 1 }}다음 사이버 위크(Cyber Week)까지 {{ $c.months }}개월 정도 남았으므로 {{ end }}시험 일정이 급하지 않다면 11월 말에서 12월 초 사이의 사이버 위크{{ if lt $c.months 1 }}(Cyber Week){{ end }}까지 기다렸다가 결제하시는 편이 낫습니다.</strong> 최근 {{ $c.years }}년간 해마다 이 기간에 단일 자격증 {{ $s }}, 번들 {{ $b }} 할인이 있었고 자격증은 구매한 뒤 12개월 안에 응시하면 되기 때문입니다.
 {{- else -}}
-<strong>if your exam date is not urgent, wait for Cyber Week, which runs from late November to early December.</strong> Every year for the past {{ $nEn }} years it brought {{ $s }} off single certifications and {{ $b }} off bundles, and you have 12 months after purchase to take the exam.
+<strong>{{ if ge $c.months 1 }}the next Cyber Week is about {{ $c.months }} months away, so {{ end }}if your exam date is not urgent, wait for Cyber Week, which runs from late November to early December.</strong> Every year for the past {{ $nEn }} years it brought {{ $s }} off single certifications and {{ $b }} off bundles, and you have 12 months after purchase to take the exam.
 {{- end -}}
 {{- end -}}
