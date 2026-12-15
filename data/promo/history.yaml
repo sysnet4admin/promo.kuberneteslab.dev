@@ -896,6 +896,9 @@ promos:
     announced: true
     code_bundle: "GLIDE26KR"
     link: "/go/lf-glide26"
+    seo:
+      description:
+        ko: "GLIDE26KR 코드로 12월 31일까지 쿠버네티스 자격증인 CKA, CKAD, CKS를 비롯한 리눅스 재단 자격증 시험을 40% 할인받을 수 있습니다(마감은 한국 시간 1월 1일 08:59). CKA 시험은 정가 $445(약 60만 원)에서 $267(약 36만 원)이 됩니다. 행사가 끝난 뒤에도 상시 30% 할인 코드는 계속 사용할 수 있습니다."
     target:
       ko: "사이트 전체(자격증, 강사 진행 교육, 기술별 강의)"
       en: "Sitewide (certifications, instructor-led training, courses by technology)"
