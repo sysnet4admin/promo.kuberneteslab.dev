@@ -3,7 +3,7 @@
 // 진행 중 링크에는 자동 meta refresh를 두지 않는다. 링크 미리보기 로봇이 따라가 Awin 클릭이 부풀기 때문이다.
 // 끝난 행사는 lib/promo-links.js의 안내 페이지를 보인다. 자동 이동 없이 상시 코드와 카탈로그 버튼만 둔다.
 // 자바스크립트가 꺼져 있으면 "이동 중" 문구 대신 버튼을 누르라는 문구와 버튼만 보인다.
-import { HTML_HEADERS, STYLE, TEXT, endedPage, endedPromo, notFound, pickLang } from '../../lib/promo-links.js';
+import { HTML_HEADERS, STYLE, endedPage, endedPromo, goText, notFound, pickLang } from '../../lib/promo-links.js';
 
 export async function onRequest({ request, params, env }) {
   const name = String(params.name || '');
@@ -17,7 +17,7 @@ export async function onRequest({ request, params, env }) {
   if (probe.status < 300 || probe.status >= 400) return notFound(env, origin);
 
   const lang = pickLang(request);
-  const t = TEXT[lang];
+  const t = goText(lang, name);
   const target = '/out/' + name;
   const html = `<!DOCTYPE html>
 <html lang="${lang}">
