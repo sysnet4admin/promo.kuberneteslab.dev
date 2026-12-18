@@ -896,7 +896,7 @@ promos:
     codes: "GLIDE26KR"
     usd_krw: 1325.5
     fx_date: "2026-12-11"
-    source: ""
+    source: "https://training.linuxfoundation.org/december-2026-promo/"
     announced: true
     code_bundle: "GLIDE26KR"
     link: "/go/lf-glide26"
