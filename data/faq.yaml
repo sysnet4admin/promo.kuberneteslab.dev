@@ -90,7 +90,13 @@ ko:
       <a href="https://github.com/sailor-sh/CK-X" target="_blank" rel="noopener">CK-X</a>를 사용하면 CKA, CKAD, CKS 모두
       시험 형식의 연습 환경을 도커(Docker)로 내 컴퓨터에 띄워 시간 제한을 두고 연습할 수 있습니다. 다만 CK-X는
       BSL(Business Source License) 1.1 라이선스라서 개인 연습처럼 운영 환경이 아닌 용도에는 무료로 이용할 수 있지만
-      일반적인 오픈소스 라이선스와는 이용 조건이 다릅니다. 또 온라인 강의와 실습 플랫폼인 KodeKloud의
+      일반적인 오픈소스 라이선스와는 이용 조건이 다릅니다. 클러스터를 직접 만들어 보면서 연습하고 싶으시다면 제가 만든
+      <a href="https://github.com/sysnet4admin/k8slab" target="_blank" rel="noopener">k8slab</a>을 사용해 VirtualBox에 쿠버네티스 실습 환경을 만들 수
+      있습니다. 베이그런트(Vagrant) 없이 명령 1줄로 설치하는 실행 파일 1개로 동작하고 관리자 권한이 필요 없으며 Windows와
+      macOS를 지원합니다. 스냅숏(snapshot)을 저장해 두었다가 되돌릴 수 있어서 설정을 바꿔 보다가 처음 상태로 돌아가기도 쉽습니다.
+      준비 중인 v0.2.1부터는 실습 폴더가 없어도 <code>k8slab up</code> 1번으로 Calico, MetalLB, Metrics Server
+      그리고 Helm까지 들어 있는 최신 쿠버네티스 4노드 클러스터를 만들 수 있고 진행 상황과 남은 시간도 화면에 보여 줍니다.
+      또 온라인 강의와 실습 플랫폼인 KodeKloud의
       <a href="/go/kodekloud-free" target="_blank" rel="noopener sponsored">무료 과정</a>(제휴 링크)에도 회원 가입만 하면
       브라우저에서 풀어 볼 수 있는 Kubernetes Challenges와 CKS Challenges가 있습니다. 강의를 들으면서 실습하고
       싶으시다면 <a href="/go/kodekloud" target="_blank" rel="noopener sponsored">KodeKloud</a>(제휴 링크) 구독에 자격증
@@ -284,7 +290,13 @@ en:
       <a href="https://github.com/sailor-sh/CK-X" target="_blank" rel="noopener">CK-X</a> runs an exam-style practice
       environment on your own computer with Docker, with a timed mode. CK-X is under the BSL (Business Source License) 1.1,
       so it is free for personal practice and other non-production use, but its terms differ from a typical open source
-      license. KodeKloud, an online course and lab platform, also lists Kubernetes Challenges and CKS Challenges among
+      license. If you would rather build a cluster yourself and practice on it, <a href="https://github.com/sysnet4admin/k8slab" target="_blank" rel="noopener">k8slab</a>,
+      a tool I made, sets up a Kubernetes lab on VirtualBox. It is a single executable without Vagrant that installs with
+      one command, needs no administrator rights, and runs on Windows and macOS. You can save snapshots and restore them,
+      so it is easy to get back to a clean state after trying out changes. From v0.2.1, which is in preparation,
+      <code>k8slab up</code> alone builds the latest Kubernetes 4-node cluster with Calico, MetalLB, Metrics Server, and
+      Helm even without a lab folder, and shows progress and the time remaining.
+      KodeKloud, an online course and lab platform, also lists Kubernetes Challenges and CKS Challenges among
       its <a href="/go/kodekloud-free" target="_blank" rel="noopener sponsored">free courses</a> (affiliate link), which
       you can solve in your browser with a free account. If you want courses with your practice, a
       <a href="/go/kodekloud" target="_blank" rel="noopener sponsored">KodeKloud</a> (affiliate link) subscription includes
