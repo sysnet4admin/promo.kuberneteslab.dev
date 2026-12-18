@@ -74,6 +74,27 @@ ko:
       기회가 1회뿐입니다(<a href="https://docs.linuxfoundation.org/tc-docs/certification/exam-terms-of-service" target="_blank" rel="noopener">시험 약관</a>). 기한과 재응시 조건에 대한 보다 상세한 내용은
       <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam" target="_blank" rel="noopener">응시자 핸드북의 시험 예약 안내</a>와
       <a href="https://training.linuxfoundation.org/about/faqs/certification-faq/" target="_blank" rel="noopener">자격증 FAQ</a>에 기록되어 있으니 참고하시기 바랍니다.
+  - q: "CKA, CKAD, CKS 시험은 어디서 연습할 수 있나요?"
+    group: 시험과 자격증
+    id: exam-practice
+    a: >-
+      시험 바우처(exam registration)에는 killer.sh 시험 시뮬레이터 2회가 들어 있는데 횟수가 정해져 있으므로 시험
+      직전에 준비 상태를 점검할 때 사용하시고 그 전에는 다른 곳에서 연습하시는 편이 좋을 것 같습니다. 이 시뮬레이터는
+      CKA, CKAD, CKS, CKNE, CNPE 그리고 LFCS 시험에 들어 있고 한 회차를 활성화하면 36시간 동안 사용할 수 있으며
+      CKA, CKAD, CKS는 1회차와 2회차의 문제가 서로 다릅니다(<a href="https://killer.sh/faq" target="_blank" rel="noopener">killer.sh FAQ</a>).
+      다만 CKA-SINGLE, CKAD-SINGLE, CKS-SINGLE처럼 이름에 SINGLE이 붙은 상품에는 시뮬레이터가 들어 있지 않습니다(<a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks" target="_blank" rel="noopener">리눅스 재단 FAQ</a>).
+      이때는 killer.sh에서 CKA, CKAD, CKS 시뮬레이터 2회 묶음을 $39.99에 따로 살 수 있고 시험에 들어 있던 2회를 모두
+      사용하신 뒤에는 12개월 안이라면 1회를 $9.99에 더 사실 수 있습니다. 무료로 연습할 곳은 시험마다 다른데 CKS는
+      <a href="https://killercoda.com/killer-shell-cks" target="_blank" rel="noopener">Killercoda의 CKS 시나리오</a>를
+      브라우저에서 풀어 보실 수 있고 무료 이용은 한 번에 1시간까지입니다. 그리고
+      <a href="https://github.com/sailor-sh/CK-X" target="_blank" rel="noopener">CK-X</a>를 사용하면 CKA, CKAD, CKS 모두
+      시험 형식의 연습 환경을 도커(Docker)로 내 컴퓨터에 띄워 시간 제한을 두고 연습할 수 있습니다. 다만 CK-X는
+      BSL(Business Source License) 1.1 라이선스라서 개인 연습처럼 운영 환경이 아닌 용도에는 무료로 이용할 수 있지만
+      일반적인 오픈소스 라이선스와는 이용 조건이 다릅니다. 또 온라인 강의와 실습 플랫폼인 KodeKloud의
+      <a href="/go/kodekloud-free" target="_blank" rel="noopener sponsored">무료 과정</a>(제휴 링크)에도 회원 가입만 하면
+      브라우저에서 풀어 볼 수 있는 Kubernetes Challenges와 CKS Challenges가 있습니다. 강의를 들으면서 실습하고
+      싶으시다면 <a href="/go/kodekloud" target="_blank" rel="noopener sponsored">KodeKloud</a>(제휴 링크) 구독에 자격증
+      강의, 실습(hands-on labs) 그리고 모의시험이 들어 있습니다.
   - q: "자격증은 몇 년 동안 유효한가요?"
     group: 시험과 자격증
     id: validity
@@ -247,6 +268,27 @@ en:
       Products marked SINGLE in their names come with only one attempt (<a href="https://docs.linuxfoundation.org/tc-docs/certification/exam-terms-of-service" target="_blank" rel="noopener">exam terms of service</a>). For more on deadlines and retakes, see the
       <a href="https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/scheduling-or-rescheduling-an-exam" target="_blank" rel="noopener">scheduling section of the Candidate Handbook</a>
       and the <a href="https://training.linuxfoundation.org/about/faqs/certification-faq/" target="_blank" rel="noopener">Certification FAQ</a>.
+  - q: "Where can I practice for the CKA, CKAD, and CKS exams?"
+    group: Exams and certifications
+    id: exam-practice
+    a: >-
+      Your exam voucher (exam registration) includes two killer.sh exam simulator sessions. They are limited, so save
+      them for checking where you stand right before the exam and practice elsewhere until then. The simulator comes
+      with the CKA, CKAD, CKS, CKNE, CNPE, and LFCS exams, each session lasts 36 hours after you activate it, and for
+      CKA, CKAD, and CKS the two sessions have different questions (<a href="https://killer.sh/faq" target="_blank" rel="noopener">killer.sh FAQ</a>).
+      Products marked SINGLE, such as CKA-SINGLE, CKAD-SINGLE, and CKS-SINGLE, do not include the simulator (<a href="https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks" target="_blank" rel="noopener">Linux Foundation FAQ</a>).
+      In that case killer.sh sells two CKA, CKAD, or CKS sessions for $39.99, and once you have used the two included
+      sessions you can buy one more for $9.99 within 12 months. Free practice depends on the exam. For CKS, the
+      <a href="https://killercoda.com/killer-shell-cks" target="_blank" rel="noopener">Killercoda CKS scenarios</a> run in your
+      browser, with free use limited to one hour at a time. For CKA, CKAD, and CKS,
+      <a href="https://github.com/sailor-sh/CK-X" target="_blank" rel="noopener">CK-X</a> runs an exam-style practice
+      environment on your own computer with Docker, with a timed mode. CK-X is under the BSL (Business Source License) 1.1,
+      so it is free for personal practice and other non-production use, but its terms differ from a typical open source
+      license. KodeKloud, an online course and lab platform, also lists Kubernetes Challenges and CKS Challenges among
+      its <a href="/go/kodekloud-free" target="_blank" rel="noopener sponsored">free courses</a> (affiliate link), which
+      you can solve in your browser with a free account. If you want courses with your practice, a
+      <a href="/go/kodekloud" target="_blank" rel="noopener sponsored">KodeKloud</a> (affiliate link) subscription includes
+      certification courses, hands-on labs, and mock exams.
   - q: "How long is the certification valid?"
     group: Exams and certifications
     id: validity
