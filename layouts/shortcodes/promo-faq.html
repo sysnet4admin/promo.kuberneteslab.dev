@@ -13,7 +13,12 @@
 {{- if not .id }}{{ warnf "data/faq.yaml: id가 없는 질문이 있습니다: %s" .q }}{{ end }}
 <details{{ with .id }} id="{{ . }}"{{ end }}>
 <summary>{{ .q }}</summary>
+{{- /* 답이 <p>로 시작하면 문단을 나눈 답이라 그대로 두고, 아니면 한 문단으로 감싼다 */}}
+{{- if hasPrefix (strings.TrimSpace .a) "<p>" }}
+<div class="promo-faq-answer">{{ .a | safeHTML }}</div>
+{{- else }}
 <p>{{ .a | safeHTML }}</p>
+{{- end }}
 {{- with .id }}
 <button type="button" class="promo-faq-link" data-faq-link="{{ . }}" data-copied-label="{{ cond $ko "질문과 링크를 복사했습니다" "Question and link copied" }}">{{ cond $ko "질문과 링크 복사" "Copy question and link" }}</button>
 {{- end }}
