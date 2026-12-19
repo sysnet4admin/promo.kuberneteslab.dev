@@ -907,8 +907,8 @@ promos:
       ko: "사이트 전체(자격증, 강사 진행 교육, 기술별 강의)"
       en: "Sitewide (certifications, instructor-led training, courses by technology)"
     note:
-      ko: "12월 15~18일은 리눅스 재단이 공개한 행사이고 19~31일은 제휴 파트너 전용으로 이어짐. 행사 페이지가 12월 15일에 열려 링크는 자격증 카탈로그로 연결"
-      en: "Public Linux Foundation promotion on Dec 15-18, then affiliate partners only on Dec 19-31. The promotion page opens on Dec 15, so the link goes to the certification catalog"
+      ko: "12월 15~18일은 리눅스 재단이 공개한 행사이고 19~31일은 제휴 파트너 전용으로 이어짐. 행사 페이지에는 12월 18일 종료만 적혀 있어 링크는 전체 카탈로그로 연결"
+      en: "Public Linux Foundation promotion on Dec 15-18, then affiliate partners only on Dec 19-31. The promotion page only states the Dec 18 end, so the link goes to the full catalog"
   - start: "2026-12-19T00:00:00Z"
     end: "2026-12-31T23:59:00Z"
     show_from: "2026-12-19T05:00:00Z"
