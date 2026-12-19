@@ -909,3 +909,29 @@ promos:
     note:
       ko: "12월 15~18일은 리눅스 재단이 공개한 행사이고 19~31일은 제휴 파트너 전용으로 이어짐. 행사 페이지가 12월 15일에 열려 링크는 자격증 카탈로그로 연결"
       en: "Public Linux Foundation promotion on Dec 15-18, then affiliate partners only on Dec 19-31. The promotion page opens on Dec 15, so the link goes to the certification catalog"
+  - start: "2026-12-19T00:00:00Z"
+    end: "2026-12-31T23:59:00Z"
+    show_from: "2026-12-19T05:00:00Z"
+    name: "12 Deals (Affiliate Exclusive)"
+    single: 40
+    bundle: 50
+    codes: "GLIDE26KR / 12KUBEKR / 12BUNKR / 12PATHKR / 12SUPERKR"
+    usd_krw: 1345.05
+    fx_date: "2026-12-18"
+    source: ""
+    announced: true
+    code_single: "GLIDE26KR"
+    code_bundle: "12KUBEKR"
+    label_bundle:
+      ko: "번들(CKA+CKAD+CKS, 골든 쿠버스트로넛)"
+      en: "Bundles (CKA+CKAD+CKS, Golden Kubestronaut)"
+    link: "/go/lf-glide26"
+    seo:
+      description:
+        ko: "12KUBEKR 코드로 12월 31일까지 CKA+CKAD+CKS 번들, 골든 쿠버스트로넛(Golden Kubestronaut) 번들 그리고 골든 쿠버스트로넛 업그레이드 번들을 50% 할인받을 수 있습니다(마감은 한국 시간 1월 1일 08:59). 쿠버네티스 자격증 3개를 묶은 CKA+CKAD+CKS 번들은 $1,245(약 167만 원)에서 $622.50(약 83만 원)이 됩니다. 단일 자격증 시험은 GLIDE26KR 코드로 40% 할인받아 CKA, CKAD, CKS가 각각 $267(약 36만 원)입니다."
+    target:
+      ko: "단일 자격증은 사이트 전체, 번들 50%는 정해진 번들 3종"
+      en: "Single certifications sitewide, 50% on three listed bundles"
+    note:
+      ko: "제휴 파트너 전용 행사라 공식 행사 페이지 없음. 단일 자격증 40%는 12월 15일에 시작한 GLIDE26KR. 12KUBEKR 50%는 CKA+CKAD+CKS 번들, 골든 쿠버스트로넛 번들, 골든 쿠버스트로넛 업그레이드 번들에만 적용. 영어 강의가 포함된 묶음은 강의와 시험 1개(CKA, CKAD, CKS) 60%(12BUNKR), CKNE, PTCA, MCPA 패스웨이 50%(12PATHKR), 슈퍼 번들 75%(12SUPERKR)"
+      en: "Affiliate partner promotion with no dedicated official page. The 40% on single certifications is GLIDE26KR, which started on Dec 15. 12KUBEKR (50%) applies only to the CKA+CKAD+CKS bundle, the Golden Kubestronaut bundle, and the Kubestronaut to Golden Kubestronaut upgrade bundle. Packages that include courses: course plus one exam (CKA, CKAD, CKS) 60% (12BUNKR), CKNE, PTCA, and MCPA pathways 50% (12PATHKR), Super Bundles 75% (12SUPERKR)"
